@@ -1,0 +1,9 @@
+{
+  "id": "training-app",
+  "name": "Training App",
+  "version": "0.1.0",
+  "minAppVersion": "1.13.2",
+  "description": "Prepares the training sessions from the TrainingApp backend and sends what you did.",
+  "author": "Antonio Bilotta",
+  "isDesktopOnly": false
+}
