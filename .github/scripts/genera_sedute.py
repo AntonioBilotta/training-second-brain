@@ -23,13 +23,22 @@ def kg(x):
 
 
 def riscaldamento(cfg, carico, alzata):
-    out = []
-    if alzata in ("squat", "panca"):
-        out.append("- [ ] bilanciere × 10 *(risc.)*")
-    for frac, reps in cfg["riscaldamento"]:
-        w = r25(carico * frac)
-        if w > 20:
-            out.append(f"- [ ] {kg(w)} × {reps} *(risc.)*")
+    r = cfg["riscaldamento"]
+    if isinstance(r, list):  # formato originale: frazioni del primo carico allenante
+        out = ["- [ ] bilanciere × 10 *(risc.)*"] if alzata in ("squat", "panca") else []
+        for frac, reps in r:
+            w = r25(carico * frac)
+            if w > 20:
+                out.append(f"- [ ] {kg(w)} × {reps} *(risc.)*")
+        return out
+    # salti uguali in kg dal carico di partenza al primo carico allenante
+    start = r["partenza"].get(alzata, 20)
+    n = r["serie"] if carico >= 100 else r["serie_sotto_100"]
+    reps = r["reps"][:n] if n <= len(r["reps"]) else r["reps"] + [1] * (n - len(r["reps"]))
+    out = [f"- [ ] {kg(start)} × {10 if start <= 20 else 5} *(risc.)*"]
+    step = (carico - start) / (n + 1)
+    for k in range(1, n + 1):
+        out.append(f"- [ ] {kg(r25(start + k * step))} × {reps[k-1]} *(risc.)*")
     return out
 
 
@@ -61,7 +70,7 @@ def blocco(cfg, b, mc, wk_in_mc, settimana):
         lines[1:1] = [f"*Esecuzione:* {var} per 1\", poi completa l'alzata", ""]
         lines += [f"- [ ] {kg(c)} × {b['reps']}"] * b["serie"]
     elif t == "tempo_bench":
-        lines += ["- [ ] bilanciere × 10 *(risc.)*", "- [ ] riscaldamento a salire *(risc.)*",
+        lines += ["- [ ] 20 × 10 *(risc.)*", "- [ ] riscaldamento a salti uguali *(risc.)*",
                   "- [ ] singola @6 → kg:: ", "- [ ] 2 al 90 % della singola → kg:: ", "- [ ] 2 al 90 % della singola → kg:: "]
     elif t == "rpe":
         ind = f" (indicativo {kg(b['indicativo'])})" if b.get("indicativo") else ""

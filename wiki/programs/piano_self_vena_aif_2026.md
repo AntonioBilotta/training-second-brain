@@ -1,11 +1,11 @@
 ---
 type: program
 creation_date: 2026-11-08
-update_date: 2026-11-08
+update_date: 2026-11-29
 start_date: 2026-11-09
 duration_weeks: 12
 coach: self
-related_sources: [self_vena_aif_2026, meno_intensita_piu_forza_cosa_possiamo_imparare_da_matt_vena, matt_vena_intermediate_powerlifting_program_boostcamp]
+related_sources: [self_vena_aif_2026, meno_intensita_piu_forza_cosa_possiamo_imparare_da_matt_vena, matt_vena_intermediate_powerlifting_program_boostcamp, journal_self_vena_aif_2026_mc1]
 tags: [programma, powerlifting, self_programming, matt_vena, submassimale, squat, panca_piana, stacco_da_terra, 2026, 2027]
 ---
 
@@ -39,6 +39,9 @@ Programma scritto dall'utente (self-programming) sul modello del programma inter
 `weekly_pattern`: monday A · tuesday B · thursday C · friday D (mer/sab cardio zona 2).
 
 Esposizioni settimanali: panca 4 · squat 2 (+1) · stacco 2, coerenti con la densità per alzata emersa in [[programma_11_vs_programma_15_pattern_per_alzata]].
+
+> [!note] Revisione 2026-11-29 (checkpoint MC1)
+> Carichi del MC2 confermati come da piano; riscaldamento cambiato in salti uguali in kg dal carico di partenza (bilanciere, 60 kg per lo stacco) al primo carico allenante ([[self_vena_aif_2026]], [[journal_self_vena_aif_2026_mc1]]). MC2 generato in `raw/journal/2026/da 2026-11-30 a 2026-12-18 self_vena_aif/`.
 
 ## Esecuzione delle varianti
 
@@ -127,7 +130,7 @@ File di seduta `YYYY-MM-DD W<settimana> <giornata>.md` in una cartella per micro
 
 | Microciclo | Sedute | Aderenza | Note |
 |---|---|---|---|
-| MC1 | _da ingerire_ | | |
+| MC1 | 11 su 12 (W3 D saltata) | fondamentali 111/111 ai carichi del piano; complementari 81/90 | singole W3: panca 114 @8, squat 160 @8; stacco 160 @7 (W2); freno mai scattato; nessuna nota sulla spalla — [[journal_self_vena_aif_2026_mc1]] |
 | MC2 | _da ingerire_ | | |
 | MC3 | _da ingerire_ | | |
 | MC4 + taper | _da ingerire_ | | |

@@ -1,6 +1,6 @@
 ---
 type: index
-update_date: 2026-11-08
+update_date: 2026-11-29
 ---
 
 # Wiki Index — Strength training, Powerlifting, Conditioning, Iron Log
@@ -91,6 +91,10 @@ Quick links: [[overview]] · [[log]]
 ### Programmi — self-programming
 
 - [[self_vena_aif_2026]] — companion del programma Vena + AIF 2026 (native, non validato da coach); modello Matt Vena Intermediate PL Program v3.0 adattato al rientro · 2026-11-08
+
+### Journal — Workout del programma (aggregati per microciclo)
+
+- [[journal_self_vena_aif_2026_mc1]] — MC1 W1-W3 (2026-11-09 → 11-27): 11 sedute su 12, fondamentali 111/111, singole panca 114 @8 / squat 160 @8 / stacco 160 @7, freno mai scattato · 2026-11-29
 
 ### Journal — Workout (LiftOff, aggregati per mese)
 
