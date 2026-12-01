@@ -67,6 +67,14 @@ Modifiche decise dall'utente prima della prima seduta:
 - Larsen press: esecuzione confermata (piedi sollevati, gambe tese, tocco senza fermo).
 - Riordino deciso dall'utente in base alla propria esperienza: **stacco rumeno al lunedì** (tenuto a RPE 6 fa quasi da pre-sessione per lo stacco del martedì), **bulgarian split squat al martedì** (gli lascia DOMS difficili da smaltire il giorno dopo: il mercoledì è senza pesi), tricipiti al martedì, face pull al giovedì. Diverge da Vena, che mette il rumeno al day 2.
 
+## Revisione 2026-11-29 (checkpoint microciclo 1)
+
+Decisa dall'utente al checkpoint del MC1:
+
+- Carichi del MC2 come da piano (basi invariate: squat 170, panca 115, stacco 180); il freno di sicurezza non è mai scattato.
+- Larsen press e Y-T-W invariati.
+- **Riscaldamento a salti uguali in kg**: dal carico di partenza (bilanciere per squat e panca, 60 kg per lo stacco) al primo carico allenante in salti uguali arrotondati a 2,5 kg; 4 serie (5, 3, 2, 1 rip) se il carico è ≥ 100 kg, 3 serie (5, 3, 2) sotto. Prima: 45 / 65 / 80 % del primo carico.
+
 ## Massimali di calcolo
 
 | Alzata | Base | Riferimenti |

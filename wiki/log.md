@@ -109,3 +109,9 @@ Touched pages: [[piano_self_vena_aif_2026]], [[self_vena_aif_2026]]
 
 ## [2026-11-08] ingest | Riordino complementari del programma self_vena_aif_2026 su decisione dell'utente (esperienza personale): stacco rumeno al lunedì con tetto RPE 6 come primer per lo stacco del martedì; bulgarian al martedì (DOMS); tricipiti al martedì; face pull al giovedì; MC1 rigenerato
 Touched pages: [[piano_self_vena_aif_2026]]
+
+## [2026-11-29] ingest | Checkpoint MC1 di self_vena_aif_2026: 12 file di seduta (11 eseguite, W3 D saltata) aggregati in una source page; aderenza fondamentali 111/111, complementari 81/90; singole panca 104-110-114, squat 140-150-160, stacco 150-160; freno di sicurezza mai scattato (RPE 7,5 della W3 C corretto dall'utente a 6,5); nessuna nota sulla spalla
+Touched pages: [[journal_self_vena_aif_2026_mc1]], [[piano_self_vena_aif_2026]], [[squat]], [[panca_piana]], [[stacco_da_terra]], [[index]]
+
+## [2026-11-29] other | Checkpoint MC1 → MC2 di self_vena_aif_2026: carichi MC2 confermati come da piano; riscaldamento a salti uguali in kg (programma.yaml + genera_sedute.py, revisione nel companion); generate le 12 sedute del MC2 (2026-11-30 → 2026-12-18)
+Touched pages: [[piano_self_vena_aif_2026]]

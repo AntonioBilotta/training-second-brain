@@ -1,8 +1,8 @@
 ---
 type: concept
 creation_date: 2026-08-04
-update_date: 2026-11-08
-related_sources: [aif_master_2020_02_costruzione_microciclo, aif_master_2020_10_fase_estensiva, aif_master_2020_11_fase_intensiva, aif_master_2020_12_taper, journal_2026_08_05_massimali, journal_2026_09_13_infortunio_deltoide_posteriore_dx, project_invictus_2022_powerlifting_metodo, programma_11_francesco_valente_2024, programma_15_francesco_valente_2025, journal_2026_08_workout, journal_2026_09_workout, journal_2026_10_workout, self_vena_aif_2026]
+update_date: 2026-11-29
+related_sources: [aif_master_2020_02_costruzione_microciclo, aif_master_2020_10_fase_estensiva, aif_master_2020_11_fase_intensiva, aif_master_2020_12_taper, journal_2026_08_05_massimali, journal_2026_09_13_infortunio_deltoide_posteriore_dx, project_invictus_2022_powerlifting_metodo, programma_11_francesco_valente_2024, programma_15_francesco_valente_2025, journal_2026_08_workout, journal_2026_09_workout, journal_2026_10_workout, self_vena_aif_2026, journal_self_vena_aif_2026_mc1]
 tags: [panca_piana, fondamentali, powerlifting, forza]
 ---
 
@@ -27,7 +27,7 @@ Alzata fondamentale trattata con la maggiore ampiezza nel materiale AIF Master 2
 - [[programma_11_francesco_valente_2024]] ([[francesco_valente]], 2024-05-13, 9 settimane) — panca lavorata su 3-4 sedute/settimana con presa media paralimpica + fermo 3 sec + MAV con back-off. Delta 1RM personale: **116 → 120 kg** (+4, target raggiunto).
 - [[programma_15_francesco_valente_2025]] ([[francesco_valente]], 2025-12-15, 9 settimane) — panca su 3 sedute/settimana (MAR principale, LUN complementare, GIO top-set + fermo). Introduzione di **cambio di impostazione scapolare** (più abduzione e meno depressione, consiglio ricevuto da Carola Garra in seminario). Delta 1RM personale: **125 → 115 kg** (−10, regressione tecnica attesa dal cambio ancora non consolidato).
 - Periodo **agosto–ottobre 2026** in autoregolazione libera, senza programma ([[journal_2026_08_workout]] · [[journal_2026_09_workout]] · [[journal_2026_10_workout]]): panca in **tutte le 26 sedute**, con 4 ruoli a rotazione — carico fisso o autoregolato a RPE (serie a tempo in 20 min) · paralimpica presa stretta (con/senza board) · MAV con variante salita/discesa 3" + back-off + MAV senza varianti · mignoli 81 + board 4 cm + fermo 2" (dal 2026-09-20). Top set: **120 × 1** (MAV 1, 2026-10-08).
-- [[self_vena_aif_2026]] (self-programming, 2026-11-09, 12 settimane, **in corso**) — modello del programma intermedio di [[matt_vena]]: giorno di volume + giorno di intensità, microcicli di 3 settimane (+1 rip/settimana, poi +3 %). Dettaglio: [[piano_self_vena_aif_2026]]. Panca su 4 sedute (Larsen, tempo, intensità + fermo lungo, volume + presa stretta); base 115 kg.
+- [[self_vena_aif_2026]] (self-programming, 2026-11-09, 12 settimane, **in corso**) — modello del programma intermedio di [[matt_vena]]: giorno di volume + giorno di intensità, microcicli di 3 settimane (+1 rip/settimana, poi +3 %). Dettaglio: [[piano_self_vena_aif_2026]]. Panca su 4 sedute (Larsen, tempo, intensità + fermo lungo, volume + presa stretta); base 115 kg. Microciclo 1 ([[journal_self_vena_aif_2026_mc1]]): singole del microciclo 1 a 104 @6, 110 @7 e **114 @8** (2026-11-26).
 
 ## Fastidi ricorrenti segnalati
 
@@ -60,3 +60,4 @@ Alzata fondamentale trattata con la maggiore ampiezza nel materiale AIF Master 2
 - [[journal_2026_09_workout]]
 - [[journal_2026_10_workout]]
 - [[self_vena_aif_2026]]
+- [[journal_self_vena_aif_2026_mc1]]
