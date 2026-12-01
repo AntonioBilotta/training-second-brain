@@ -7,7 +7,7 @@ This vault is an **LLM Wiki** following the [Karpathy pattern](.github/karpathy_
 
 ## Layout
 
-- `raw/` — **immutable** source material. Only the user writes here. **Never** modify anything under `raw/`. Sole exception: on the user's request, `.github/scripts/genera_sedute.py` **creates** blank session files in `raw/journal/` (see `.github/instructions/wiki-conventions.instructions.md` § *Generatore delle sedute*).
+- `raw/` — **immutable** source material. Only the user writes here. **Never** modify anything under `raw/`. Exceptions: the Training App Obsidian plugin writes the session files in `raw/journal/` ("Prepara seduta" creates them, "Invia seduta" rewrites them); at a microcycle checkpoint, `.github/scripts/genera_sedute.py --solo-cartella` creates the empty folder of the next microcycle (see `.github/instructions/wiki-conventions.instructions.md` § *Sedute e plugin Training App*).
 - `wiki/` — LLM-maintained markdown: `entities/`, `concepts/`, `sources/`, `analysis/`, plus domain-specific folders, and the navigation files `index.md`, `log.md`, `overview.md`.
 - `.github/` — schema and roles (see below).
 

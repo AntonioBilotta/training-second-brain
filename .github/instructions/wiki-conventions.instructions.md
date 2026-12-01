@@ -11,8 +11,8 @@ These conventions apply to every file inside `wiki/` (LLM-maintained markdown) a
 
 **Never modify anything under `raw/`.** It is the user's immutable source of truth. Read from `raw/`; write only to `wiki/`.
 
-> [!important] Unica eccezione: il generatore delle sedute
-> Su richiesta esplicita dell'utente, `.github/scripts/genera_sedute.py` può **creare** in `raw/journal/` i file di seduta di un microciclo (vuoti, da compilare). Non modifica mai un file esistente, salvo `--rigenera` sui soli file ancora intatti (`status: planned`, nessuna serie segnata nella colonna ✓). Una volta creato, il file è dell'utente come ogni altro file in `raw/`. Vedi *Generatore delle sedute* sotto.
+> [!important] Eccezioni: il plugin Training App e la cartella del microciclo
+> I file di seduta in `raw/journal/` li scrive il plugin Obsidian **Training App**: "Prepara seduta" crea il file di una seduta, "Invia seduta" lo riscrive dalla seduta registrata nel backend. Al checkpoint di fine microciclo `.github/scripts/genera_sedute.py --solo-cartella` crea la cartella vuota del microciclo successivo. Claude non modifica mai un file di seduta. Vedi *Sedute e plugin Training App* sotto.
 
 ## Wiki page format
 
@@ -80,13 +80,23 @@ I seed per popolare `raw/` senza dover ricordare a memoria frontmatter e sezioni
 | `raw_program_companion.md` | `raw/programs/YYYY/<program>/companion.md` | Programma legacy import (fonte esterna). |
 | `raw_check_bilancia.md` | `raw/journal/YYYY/<cartella del periodo>/YYYY-MM-DD_check_bilancia.md` | Quando misuri la composizione corporea. |
 
-I workout non hanno template da copiare: li crea il **generatore delle sedute** (sezione sotto) a partire dal programma strutturato del programma in corso. Per un workout fuori programma si crea a mano un file singolo in `raw/journal/` con lo stesso formato.
+I workout non hanno template da copiare: li scrive il **plugin Training App** (sezione sotto) a partire dal programma importato nel backend. Per un workout fuori programma si crea a mano un file singolo in `raw/journal/` con lo stesso formato.
 
 La modifica di un template va discussa nel plan e riflessa in questa istruzione + nelle pagine wiki già ingerite che ne dipendono.
 
+### Sedute e plugin Training App
+
+Dal MC2 di `self_vena_aif` (W4 A, 2026-11-30) le sedute le scrive il plugin Obsidian **Training App** (progetto TrainingApp, `clients/obsidian-plugin`), che parla col backend sul Mac (`http://192.168.1.20:5080`) con il token di Antonio salvato nelle impostazioni del plugin (`.obsidian/plugins/training-app/data.json`, escluso da git).
+
+- **"Prepara seduta"** (o "Prepara prossima seduta", o la finestra "Prepara seduta…" con prossima e recuperi) avvia la seduta nel backend, che ne salva una copia congelata del previsto, e scrive il file `training-session/v1` nella cartella del microciclo che contiene la sua data. Se il file c'è già lo apre senza toccarlo.
+- Antonio compila il file da iPad, a mano o con la vista della seduta del plugin.
+- **"Invia seduta"** registra serie e completamento nel backend e riscrive il file dalla seduta registrata (`status: done` o `moved`; le righe previste non fatte tornano con ✓ vuota, le serie in più dopo).
+- Il programma usato dal backend è quello importato (`POST /programs`, per `self_vena_aif` il `programma.v2.yaml`): se al checkpoint il programma cambia, va **reimportato**, e le sedute già preparate tengono il previsto vecchio.
+- Il checkpoint di fine microciclo (skill `checkpoint-microciclo`) crea solo la **cartella** del microciclo successivo, con un `.gitkeep`; nessun file di seduta in anticipo, perché "Prepara" non riscriverebbe un file esistente.
+
 ### Generatore delle sedute
 
-Script: `.github/scripts/genera_sedute.py`. Si lancia sul Mac (o da Claude), mai su iPad. Richiede PyYAML. Specifica dei formati: progetto TrainingApp, `docs/formats.md` (programma `training-program/v1`, seduta `training-session/v1`).
+Serve ormai solo per la cartella del microciclo (`--solo-cartella`) e come riferimento delle regole di calcolo del previsto, le stesse del backend. Script: `.github/scripts/genera_sedute.py`. Si lancia sul Mac (o da Claude), mai su iPad. Richiede PyYAML. Specifica dei formati: progetto TrainingApp, `docs/formats.md` (programma `training-program/v1`, seduta `training-session/v1`).
 
 ```bash
 python3 .github/scripts/genera_sedute.py raw/programs/YYYY/<program> <microciclo> [--rigenera]
@@ -95,7 +105,8 @@ python3 .github/scripts/genera_sedute.py raw/programs/YYYY/<program> <microciclo
 - Legge `programma.v2.yaml` se c'è, altrimenti `programma.yaml`; il file deve dichiarare `format: training-program/v1` e viene validato prima di generare.
 - Crea i file di **un microciclo alla volta** nella cartella `raw/journal/YYYY/da <prima seduta> a <ultima seduta> <programma>/` (`YYYY-MM-DD W<settimana> <giornata>.md`). Il microciclo è il numero progressivo attraverso i blocchi del programma: in `self_vena_aif` MC1-MC4 sono l'accumulo, MC5 il taper e test (W12).
 - Non sovrascrive mai un file esistente. `--rigenera` riscrive solo i file intatti (`status: planned`, nessuna ✓): serve quando, a un checkpoint, cambiano i carichi del microciclo successivo.
-- Si genera il microciclo N+1 al checkpoint di fine microciclo N, insieme all'ingest del microciclo N.
+- Al checkpoint di fine microciclo N si lancia con `--solo-cartella` sul microciclo N+1: crea la cartella con un `.gitkeep` e nessuna seduta. Senza l'opzione genera i file di seduta: non si usa più, perché le sedute le scrive il plugin.
+- Richiede PyYAML: sul Mac lo ha `/usr/bin/python3`.
 - `genera_sedute_v1.py` è il vecchio generatore (formato a checklist, `programma.yaml` originale): non si usa più, resta per riferimento.
 
 **Formato del file di seduta** (`training-session/v1`, dal MC2 di `self_vena_aif`)
@@ -112,17 +123,17 @@ python3 .github/scripts/genera_sedute.py raw/programs/YYYY/<program> <microciclo
 
 **Sincronizzazione git (Mac ↔ iPad)**
 
-- I file si generano sul Mac → commit + push → pull su iPad prima di allenarsi.
-- Dopo la generazione un file di seduta si modifica **solo da iPad**; il Mac scrive solo in `wiki/` e crea file nuovi. Così non ci sono conflitti di merge.
+- Le sedute le scrive il plugin sull'iPad (o sul Mac, se si prepara da lì) → Fit sincronizza con `main`.
+- Il Mac, al checkpoint, scrive solo in `wiki/`, crea la cartella del microciclo successivo e, se approvato, rivede il programma → commit + push → sync di Fit sull'iPad prima della prossima "Prepara". Un file di seduta si modifica solo dal plugin o da chi si allena; così non ci sono conflitti di merge.
 
 ### Pattern plan-vs-actual (programmi di allenamento)
 
 Il flusso di allenamento è separato in due layer che rimangono sincronizzati tramite frontmatter:
 
 - **Plan** → `raw/programs/<program>/{companion.md, <binario originale> | programma.yaml | programma.v2.yaml}` — prescrizioni target, immutabili una volta iniziato il ciclo. Il `companion.md` porta anche un campo `weekly_pattern` che mappa i giorni della settimana alle giornate del piano (es. `monday: A, tuesday: B, thursday: C, friday: D`), necessario per derivare la giornata di un workout dal suo `date`.
-- **Actual** → `raw/journal/YYYY/da <inizio> a <fine> <programma>/YYYY-MM-DD W<settimana> <giornata>.md` — file creato dal generatore e compilato dall'utente: serie segnate, celle corrette, RPE, note.
+- **Actual** → `raw/journal/YYYY/da <inizio> a <fine> <programma>/YYYY-MM-DD W<settimana> <giornata>.md` — file scritto dal plugin Training App (MC1: dal generatore) e compilato dall'utente: serie segnate, celle corrette, RPE, note.
 
-Nei file creati dal generatore `program`, `week`, `microcycle` e `day` (nel MC1: `settimana`, `microciclo`, `giornata`) sono **già scritti** nel frontmatter: non vanno derivati. Una seduta spostata resta legata alla sua giornata; la data reale è in `actual_date` (MC1: `data_effettiva`).
+Nei file scritti dal plugin o dal generatore `program`, `week`, `microcycle` e `day` (nel MC1: `settimana`, `microciclo`, `giornata`) sono **già scritti** nel frontmatter: non vanno derivati. Una seduta spostata resta legata alla sua giornata; la data reale è in `actual_date` (MC1: `data_effettiva`).
 
 Per i workout scritti a mano o storici (LiftOff) vale ancora la derivazione all'ingest: `program:` obbligatorio; `settimana` = `(date - program.start_date) / 7 + 1`; `giornata` dal `weekday(date)` letto dal `weekly_pattern`, salvo override esplicito `giornata:`.
 
@@ -132,7 +143,7 @@ Ingest tipico:
 
 - All'arrivo di un programma monolitico da coach esterno: `/wiki-ingest raw/programs/YYYY/<program>/companion.md` → source page + program detail (vedi regola doppia-pagina sotto).
 - Programma native: `/wiki-ingest raw/programs/YYYY/<program>/companion.md` → stesse due pagine.
-- A ogni checkpoint di fine microciclo: ingest delle sedute del microciclo **aggregate in una sola source page** `wiki/sources/journal_<program>_mc<N>.md`, aggiornamento della tabella plan-vs-actual nella program detail, poi generazione del microciclo successivo.
+- A ogni checkpoint di fine microciclo: ingest delle sedute del microciclo **aggregate in una sola source page** `wiki/sources/journal_<program>_mc<N>.md`, aggiornamento della tabella plan-vs-actual nella program detail, poi cartella del microciclo successivo (skill `checkpoint-microciclo`).
 - Workout fuori programma: ingest aggregato per mese (`wiki/sources/journal_YYYY_MM_workout.md`), come per i workout storici ago-ott 2026.
 
 ### Regola doppia-pagina per programmi

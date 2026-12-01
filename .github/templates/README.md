@@ -8,10 +8,10 @@ Il flusso di allenamento è separato in due layer:
 
 - **Plan** (immutabile una volta iniziato il ciclo) → `raw/programs/YYYY/<program>/`. Pattern **legacy import**: `companion.md` + binario originale del coach (ODS/PDF/foglio). Pattern **native** (programma scritto dall'utente): `companion.md` + `programma.yaml` (formato `training-program/v1`).
 - **Actual** (una entry per seduta) → `raw/journal/YYYY/<cartella del periodo>/` (`da <inizio> a <fine> <programma>/` per un microciclo, `da <inizio> a <fine>/` senza programma):
-  - **File singolo** per default. Per i programmi: `YYYY-MM-DD W<settimana> <giornata>.md`, creato da `.github/scripts/genera_sedute.py` con una tabella per esercizio già compilata col previsto. I workout storici fino al 2026-10-10 vengono da LiftOff (dismesso).
+  - **File singolo** per default. Per i programmi: `YYYY-MM-DD W<settimana> <giornata>.md`, scritto dal plugin Training App ("Prepara seduta") con una tabella per esercizio già compilata col previsto; il MC1 di `self_vena_aif` viene dal vecchio generatore. I workout storici fino al 2026-10-10 vengono da LiftOff (dismesso).
   - **Cartella** solo se hai più artefatti nello stesso giorno: `YYYY-MM-DD/` che contiene più `.md` (es. `check_bilancia.md`, `sonno.md`) più eventuali binari.
 
-Nei file generati `program`, `week`, `microcycle` e `day` sono già nel frontmatter. Formato, regole di compilazione e flusso git: `.github/instructions/wiki-conventions.instructions.md` § *Generatore delle sedute*.
+Nei file di seduta `program`, `week`, `microcycle` e `day` sono già nel frontmatter. Formato, regole di compilazione e flusso git: `.github/instructions/wiki-conventions.instructions.md` § *Sedute e plugin Training App* e § *Generatore delle sedute*.
 
 Il vantaggio: `@wiki-reader` può incrociare piano ↔ esecuzione (es. *"quante sedute ho completato al 100 % del target vs sotto?"*), cosa impossibile con Google Sheet monolitici. Nel pattern legacy import il log di esecuzione è spesso già dentro il binario originale (colonna `Done` in un ODS, ecc.) — durante l'ingest il maintainer estrae la compliance dal binario e la mette nella program detail wiki.
 

@@ -9,10 +9,13 @@ in entrambi i casi deve dichiarare `format: training-program/v1`.
 Cartella di uscita: raw/journal/<anno prima seduta>/da <prima data> a <ultima data> <programma>/
 dove <programma> è il nome della cartella del programma senza la data (es. self_vena_aif).
 
-Uso:  python3 .github/scripts/genera_sedute.py <cartella_programma> <microciclo> [--rigenera]
+Uso:  python3 .github/scripts/genera_sedute.py <cartella_programma> <microciclo> [--rigenera | --solo-cartella]
 <microciclo> è il numero progressivo attraverso i blocchi (nel programma in corso il taper è 5).
 Non sovrascrive un file esistente. Con --rigenera sovrascrive SOLO i file ancora intatti
 (status: planned e nessuna serie segnata nella colonna ✓); quelli già usati da iPad non si toccano.
+Con --solo-cartella crea solo la cartella del microciclo con un .gitkeep, senza sedute: è il caso
+normale da quando le sedute le scrive il plugin Training App ("Prepara seduta"), che mette ogni
+file nella cartella del microciclo che contiene la sua data.
 """
 import sys, datetime, pathlib, re
 from decimal import Decimal, ROUND_FLOOR
@@ -219,7 +222,7 @@ def intatto(testo):
 
 # --- main ------------------------------------------------------------------------------------
 
-def main(prog_dir, mc, rigenera=False):
+def main(prog_dir, mc, rigenera=False, solo_cartella=False):
     prog_dir = pathlib.Path(prog_dir).resolve()
     root = prog_dir.parents[3]  # vault root: <vault>/raw/programs/<anno>/<programma>
     file = prog_dir / "programma.v2.yaml"
@@ -242,6 +245,12 @@ def main(prog_dir, mc, rigenera=False):
     d0, d1 = min(s[2] for s in sedute), max(s[2] for s in sedute)
     nome = prog_dir.name.split("_", 1)[1]
     out_dir = root / "raw" / "journal" / str(d0.year) / f"da {d0.isoformat()} a {d1.isoformat()} {nome}"
+    if solo_cartella:
+        out_dir.mkdir(parents=True, exist_ok=True)
+        (out_dir / ".gitkeep").touch()
+        print("programma:", file.relative_to(root))
+        print("cartella:", out_dir.relative_to(root))
+        return
     creati, saltati = [], []
     for settimana, giorno, data in sorted(sedute, key=lambda s: s[2]):
         path = out_dir / f"{data.isoformat()} W{settimana} {giorno}.md"
@@ -259,4 +268,4 @@ def main(prog_dir, mc, rigenera=False):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1], int(sys.argv[2]), "--rigenera" in sys.argv)
+    main(sys.argv[1], int(sys.argv[2]), "--rigenera" in sys.argv, "--solo-cartella" in sys.argv)
