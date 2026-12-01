@@ -1,0 +1,802 @@
+/*
+ * The session files and the windows of the plugin. Only Obsidian's theme variables: colors, fonts and spacing follow
+ * the theme, light or dark, on desktop and on iPad.
+ */
+
+/*
+ * Session files: .training-session is on the markdown views of training-session/v1 files only (sessionView.ts), so
+ * the other notes of the vault keep their look. The file is what is touched during the workout: rows tall enough for
+ * a finger, a ✓ column that stands out, the % (informative) quieter.
+ */
+.training-session table {
+  font-variant-numeric: tabular-nums;
+}
+
+.training-session .markdown-rendered table {
+  width: 100%;
+}
+
+.training-session .markdown-rendered :is(td, th),
+.training-session .cm-table-widget .table-cell-wrapper {
+  padding: var(--size-4-3);
+  min-width: 3.5em;
+  min-height: 44px;
+}
+
+.training-session .markdown-rendered td {
+  height: 44px;
+}
+
+.training-session .cm-table-widget :is(td, th) {
+  padding: 0;
+}
+
+.training-session th {
+  color: var(--text-muted);
+}
+
+.training-session :is(td, th):nth-child(3) {
+  color: var(--text-muted);
+}
+
+.training-session :is(td, th):last-child {
+  width: 4.5em;
+  text-align: center;
+  font-weight: var(--font-bold);
+  background-color: var(--background-secondary);
+}
+
+/* Properties: only what is read or written in the gym; type, format, program and microcycle stay in the file. */
+.training-session .metadata-container {
+  font-size: var(--font-ui-small);
+}
+
+.training-session .metadata-property:is(
+    [data-property-key="type"],
+    [data-property-key="format"],
+    [data-property-key="program"],
+    [data-property-key="microcycle"]
+  ),
+.training-session .metadata-add-button {
+  display: none;
+}
+
+/* "Prepara seduta…": section titles aligned with the rows below them. */
+.training-app-prepare .setting-item-heading {
+  padding-left: 0;
+}
+
+/* The confirmation window of "Invia seduta". */
+
+.training-app-send .training-app-send-when {
+  margin: 0 0 var(--size-4-4);
+  color: var(--text-muted);
+}
+
+.training-app-send-exercise {
+  padding: var(--size-4-3) 0;
+  border-top: 1px solid var(--background-modifier-border);
+}
+
+.training-app-send-exercise-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--size-4-4);
+  font-weight: var(--font-semibold);
+}
+
+.training-app-send-count {
+  flex-shrink: 0;
+  font-weight: var(--font-normal);
+  font-size: var(--font-ui-small);
+  font-variant-numeric: tabular-nums;
+  color: var(--text-muted);
+}
+
+.training-app-send-exercise.is-not-done .training-app-send-exercise-head {
+  font-weight: var(--font-normal);
+  color: var(--text-muted);
+}
+
+/* The working sets: number, what was done, and the plan only where it differs. */
+.training-app-send-sets {
+  display: grid;
+  grid-template-columns: 2em max-content 1fr;
+  column-gap: var(--size-4-4);
+  row-gap: var(--size-2-2);
+  margin-top: var(--size-4-2);
+  font-variant-numeric: tabular-nums;
+}
+
+.training-app-send-number {
+  color: var(--text-muted);
+  text-align: right;
+}
+
+.training-app-send-planned {
+  color: var(--text-muted);
+  font-size: var(--font-ui-small);
+  align-self: center;
+}
+
+.training-app-send-sets .is-changed {
+  color: var(--text-accent);
+  font-weight: var(--font-semibold);
+}
+
+.training-app-send-note {
+  margin-top: var(--size-4-2);
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+/* Errors and warnings have a title in the normal color: in the light theme their colors alone are too faint. */
+.training-app-send-messages-title {
+  margin-top: var(--size-4-4);
+  font-weight: var(--font-semibold);
+}
+
+.training-app-send-messages {
+  margin: var(--size-4-2) 0 0;
+  padding-left: var(--size-4-6);
+}
+
+.training-app-send-messages.is-warning {
+  color: var(--text-warning);
+}
+
+.training-app-send-messages.is-error {
+  color: var(--text-error);
+}
+
+.training-app-send-messages li + li {
+  margin-top: var(--size-2-3);
+}
+
+/* The buttons stay at the bottom of the window while a long summary scrolls. */
+.training-app-send .training-app-send-actions {
+  position: sticky;
+  bottom: calc(-1 * var(--size-4-4));
+  margin-top: var(--size-4-4);
+  padding: var(--size-4-3) 0;
+  background-color: var(--modal-background);
+  border-top: 1px solid var(--background-modifier-border);
+}
+
+/*
+ * The session view (sessionPanelView.ts): the gym screen over the session file. Targets of at least 44 px, numbers
+ * tabular, only theme variables, so light and dark follow Obsidian. Two columns on a wide pane (iPad in landscape);
+ * below 700 px the side bar goes on top and the exercises scroll sideways.
+ */
+.workspace-leaf-content[data-type="training-app-session"] .view-content.training-app-panel {
+  container-type: inline-size;
+  padding: 0;
+  overflow: hidden;
+}
+
+.training-app-panel-layout {
+  display: flex;
+  height: 100%;
+}
+
+.training-app-panel button {
+  font: inherit;
+  cursor: pointer;
+}
+
+.training-app-panel-muted {
+  color: var(--text-muted);
+}
+
+.training-app-panel-numbers {
+  font-variant-numeric: tabular-nums;
+}
+
+.training-app-panel-empty {
+  margin: auto;
+  padding: var(--size-4-8);
+  color: var(--text-muted);
+  text-align: center;
+}
+
+/* Side bar: session, progress, exercises, send. */
+.training-app-panel-side {
+  width: 300px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--size-4-4);
+  padding: var(--size-4-6) var(--size-4-4) var(--size-4-4);
+  background-color: var(--background-secondary);
+  border-right: 1px solid var(--background-modifier-border);
+  overflow-y: auto;
+}
+
+.training-app-panel-heading {
+  display: flex;
+  flex-direction: column;
+  gap: var(--size-2-2);
+  padding: 0 var(--size-4-2);
+  font-size: var(--font-ui-small);
+}
+
+.training-app-panel-heading h1 {
+  margin: 0;
+  font-size: calc(var(--font-ui-medium) * 1.75);
+  line-height: 1.2;
+}
+
+.training-app-panel-heading h1 + span {
+  font-size: var(--font-ui-medium);
+}
+
+.training-app-panel-progress {
+  display: flex;
+  flex-direction: column;
+  gap: var(--size-4-2);
+  padding: 0 var(--size-4-2);
+}
+
+.training-app-panel-bar {
+  height: 6px;
+  border-radius: 3px;
+  background-color: var(--background-modifier-border);
+}
+
+.training-app-panel-bar-fill {
+  height: 6px;
+  border-radius: 3px;
+  background-color: var(--interactive-accent);
+}
+
+.training-app-panel-exercises {
+  display: flex;
+  flex-direction: column;
+  gap: var(--size-2-2);
+  flex-grow: 1;
+}
+
+.training-app-panel button.training-app-panel-exercise {
+  display: flex;
+  align-items: center;
+  gap: var(--size-4-2);
+  min-height: 48px;
+  height: auto;
+  padding: var(--size-2-2) var(--size-4-3);
+  border: 0;
+  border-radius: var(--radius-m);
+  background: transparent;
+  box-shadow: none;
+  color: var(--text-normal);
+  text-align: left;
+}
+
+.training-app-panel button.training-app-panel-exercise.is-viewed {
+  background-color: var(--background-primary);
+  box-shadow: inset 0 0 0 1px var(--background-modifier-border);
+  font-weight: var(--font-semibold);
+}
+
+.training-app-panel-dot {
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  border: 2px solid var(--background-modifier-border);
+  --icon-size: 14px;
+  --icon-stroke: 3px;
+}
+
+.is-done > .training-app-panel-dot {
+  border: 0;
+  color: var(--color-green);
+  background-color: rgba(var(--color-green-rgb), 0.16);
+}
+
+.is-current > .training-app-panel-dot {
+  border: 0;
+  color: var(--text-on-accent);
+  background-color: var(--interactive-accent);
+}
+
+.training-app-panel-exercise-label {
+  flex-grow: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.training-app-panel-count {
+  font-size: var(--font-ui-small);
+  font-variant-numeric: tabular-nums;
+}
+
+.training-app-panel-actions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--size-4-2);
+}
+
+.training-app-panel button.training-app-panel-send {
+  height: 52px;
+  border-radius: var(--radius-l);
+  font-size: var(--font-ui-medium);
+  font-weight: var(--font-semibold);
+}
+
+.training-app-panel button.training-app-panel-open {
+  height: 44px;
+  border-radius: var(--radius-l);
+}
+
+/* Main: exercise on screen, timer, sets. */
+.training-app-panel-main {
+  flex-grow: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.training-app-panel-header {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--size-4-4);
+  padding: var(--size-4-6) var(--size-4-8) var(--size-4-4);
+  border-bottom: 1px solid var(--background-modifier-border);
+}
+
+.training-app-panel-titles {
+  flex-grow: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--size-2-1);
+  font-size: var(--font-ui-small);
+}
+
+.training-app-panel-titles h2 {
+  margin: 0;
+  font-size: calc(var(--font-ui-medium) * 1.6);
+  line-height: 1.2;
+}
+
+.training-app-panel button.training-app-panel-back {
+  height: 44px;
+}
+
+.training-app-panel-timer {
+  display: flex;
+  align-items: center;
+  gap: var(--size-4-2);
+  padding: var(--size-2-3) var(--size-2-3) var(--size-2-3) var(--size-4-4);
+  border-radius: var(--radius-l);
+  border: 1px solid var(--background-modifier-border);
+  background-color: var(--background-secondary);
+}
+
+.training-app-panel-timer.is-over {
+  border-color: var(--interactive-accent);
+}
+
+.training-app-panel-timer-texts {
+  display: flex;
+  flex-direction: column;
+  gap: var(--size-2-1);
+}
+
+.training-app-panel-timer-label {
+  font-size: var(--font-ui-smaller);
+}
+
+.training-app-panel-timer-value {
+  min-width: 3.2em;
+  font-size: calc(var(--font-ui-medium) * 1.5);
+  font-weight: var(--font-bold);
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+}
+
+.training-app-panel button.training-app-panel-timer-button {
+  height: 44px;
+  min-width: 64px;
+}
+
+.training-app-panel-body {
+  flex-grow: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--size-4-4);
+  padding: var(--size-4-5) var(--size-4-8) var(--size-4-8);
+}
+
+.training-app-panel-info {
+  display: flex;
+  flex-direction: column;
+  gap: var(--size-2-3);
+}
+
+.training-app-panel-callout {
+  padding: var(--size-4-3) var(--size-4-4);
+  border-radius: var(--radius-m);
+  border-left: 3px solid var(--color-blue);
+  background-color: rgba(var(--color-blue-rgb), 0.1);
+}
+
+.training-app-panel-sets {
+  display: flex;
+  flex-direction: column;
+  gap: var(--size-2-3);
+}
+
+.training-app-panel-row {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 4fr) 72px;
+  align-items: center;
+  gap: var(--size-4-2);
+  min-height: 56px;
+  padding: 0 var(--size-4-3);
+  border: 1px solid var(--background-modifier-border);
+  border-radius: var(--radius-l);
+}
+
+.training-app-panel-head {
+  grid-template-columns: 44px 56px repeat(3, minmax(0, 1fr)) 72px;
+  min-height: 0;
+  border: 0;
+  color: var(--text-muted);
+  font-size: var(--font-ui-small);
+}
+
+.training-app-panel-head > span:last-child {
+  text-align: center;
+}
+
+.training-app-panel-row.is-done {
+  background:
+    linear-gradient(rgba(var(--color-green-rgb), 0.07), rgba(var(--color-green-rgb), 0.07)),
+    var(--background-primary);
+}
+
+.training-app-panel-row.is-warmup {
+  color: var(--text-muted);
+}
+
+.training-app-panel button.training-app-panel-row-select {
+  display: grid;
+  grid-template-columns: 56px repeat(3, minmax(0, 1fr));
+  align-items: center;
+  gap: var(--size-4-2);
+  min-height: 54px;
+  height: auto;
+  padding: 0;
+  border: 0;
+  background: none;
+  box-shadow: none;
+  color: inherit;
+  text-align: left;
+  font-size: var(--font-ui-medium);
+}
+
+.training-app-panel-row-name {
+  display: flex;
+  flex-direction: column;
+  font-weight: var(--font-semibold);
+}
+
+.training-app-panel-row-name .training-app-panel-changed {
+  font-size: var(--font-ui-smaller);
+}
+
+.training-app-panel-changed {
+  color: var(--text-accent);
+  font-size: var(--font-ui-small);
+  font-weight: var(--font-semibold);
+}
+
+.training-app-panel-check-cell {
+  display: flex;
+  justify-content: center;
+}
+
+.training-app-panel button.training-app-panel-check {
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  border-radius: 50%;
+  border: 2px solid var(--background-modifier-border);
+  background: transparent;
+  box-shadow: none;
+  color: var(--text-muted);
+  --icon-size: 22px;
+  --icon-stroke: 3px;
+}
+
+.training-app-panel button.training-app-panel-check[aria-pressed="true"] {
+  border: 0;
+  background-color: var(--color-green);
+  color: var(--background-primary);
+}
+
+/*
+ * Every row sits in a slot: the row slides to the left on the swipe and uncovers "Elimina" behind it, and the whole
+ * slot moves while it is dragged by the handle. The row is opaque, so "Elimina" only shows when the row moves.
+ */
+.training-app-panel-slot {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius-l);
+  transform: translateY(var(--training-app-drag, 0px));
+}
+
+.training-app-panel-slot.is-shifting {
+  transition: transform 150ms ease;
+}
+
+.training-app-panel-slot.is-dragging {
+  z-index: 2;
+  box-shadow: var(--shadow-l);
+}
+
+.training-app-panel-slot > .training-app-panel-row,
+.training-app-panel-slot > .training-app-panel-current {
+  position: relative;
+  z-index: 1;
+  background-color: var(--background-primary);
+  transform: translateX(var(--training-app-swipe, 0px));
+  touch-action: pan-y;
+}
+
+.training-app-panel-slot > .is-animating {
+  transition: transform 180ms ease;
+}
+
+.training-app-panel button.training-app-panel-remove {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 0;
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--size-2-1);
+  width: 96px;
+  height: auto;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-l);
+  background-color: var(--color-red);
+  box-shadow: none;
+  color: var(--text-on-accent);
+  font-size: var(--font-ui-small);
+  font-weight: var(--font-semibold);
+}
+
+.training-app-panel-slot.is-open > button.training-app-panel-remove {
+  display: flex;
+}
+
+.training-app-panel button.training-app-panel-handle {
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
+  box-shadow: none;
+  color: var(--text-muted);
+  cursor: grab;
+  touch-action: none;
+}
+
+.training-app-panel-slot.is-dragging button.training-app-panel-handle {
+  cursor: grabbing;
+}
+
+.training-app-panel-current-title > button.training-app-panel-handle {
+  align-self: center;
+  margin-left: calc(-1 * var(--size-4-2));
+}
+
+.training-app-panel button.training-app-panel-add {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--size-4-2);
+  min-height: 44px;
+  height: auto;
+  border: 1px dashed var(--background-modifier-border);
+  border-radius: var(--radius-l);
+  background: none;
+  box-shadow: none;
+  color: var(--text-muted);
+  font-size: var(--font-ui-medium);
+}
+
+.training-app-panel button.training-app-panel-add:hover {
+  color: var(--text-normal);
+  border-color: var(--interactive-accent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .training-app-panel-slot.is-shifting,
+  .training-app-panel-slot > .is-animating {
+    transition: none;
+  }
+}
+
+/* The set in progress. */
+.training-app-panel-current {
+  display: flex;
+  flex-direction: column;
+  gap: var(--size-4-4);
+  padding: var(--size-4-4);
+  border-radius: var(--radius-l);
+  border: 2px solid var(--interactive-accent);
+  background:
+    linear-gradient(hsla(var(--interactive-accent-hsl), 0.08), hsla(var(--interactive-accent-hsl), 0.08)),
+    var(--background-primary);
+}
+
+.training-app-panel-current-title {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: var(--size-4-3);
+}
+
+.training-app-panel-current-name {
+  font-size: var(--font-ui-large);
+  font-weight: var(--font-bold);
+}
+
+.training-app-panel-steppers {
+  display: flex;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: var(--size-4-4) var(--size-4-6);
+}
+
+.training-app-panel-stepper {
+  display: flex;
+  flex-direction: column;
+  gap: var(--size-2-3);
+}
+
+.training-app-panel-stepper-label {
+  font-size: var(--font-ui-small);
+}
+
+.training-app-panel-stepper-line {
+  display: flex;
+  align-items: center;
+  gap: var(--size-4-2);
+}
+
+.training-app-panel button.training-app-panel-step {
+  width: 52px;
+  height: 52px;
+  padding: 0;
+  border-radius: var(--radius-l);
+  font-size: 1.6em;
+  line-height: 1;
+}
+
+/* The value is a field: it looks like the number until it is touched, then shows its border. */
+.training-app-panel input.training-app-panel-stepper-value {
+  width: 3.4em;
+  height: 52px;
+  padding: 0 var(--size-2-2);
+  border: 1px solid transparent;
+  border-radius: var(--radius-m);
+  background: transparent;
+  box-shadow: none;
+  color: var(--text-normal);
+  text-align: center;
+  font-size: calc(var(--font-ui-medium) * 2);
+  font-weight: var(--font-bold);
+  font-variant-numeric: tabular-nums;
+}
+
+.training-app-panel input.training-app-panel-stepper-value:focus {
+  border-color: var(--interactive-accent);
+  background-color: var(--background-primary);
+}
+
+.training-app-panel input.training-app-panel-stepper-value::placeholder {
+  color: var(--text-normal);
+}
+
+/* "Fatta" takes the room left on the line of the steppers, or the whole line when it wraps. */
+.training-app-panel button.training-app-panel-done {
+  flex: 1 0 156px;
+  height: 64px;
+  padding: 0 var(--size-4-6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--size-4-2);
+  border-radius: var(--radius-l);
+  font-size: var(--font-ui-large);
+  font-weight: var(--font-bold);
+  --icon-size: 24px;
+  --icon-stroke: 3px;
+}
+
+.training-app-panel button.training-app-panel-done.is-done {
+  background-color: var(--color-green);
+  color: var(--background-primary);
+}
+
+.training-app-panel-note {
+  display: flex;
+  flex-direction: column;
+  gap: var(--size-2-3);
+  margin-top: var(--size-2-2);
+}
+
+.training-app-panel-note label {
+  color: var(--text-muted);
+  font-size: var(--font-ui-small);
+}
+
+.training-app-panel-note input {
+  height: 48px;
+  font-size: var(--font-ui-medium);
+}
+
+/* iPad in portrait, iPhone: side bar on top, exercises in a row that scrolls. */
+@container (max-width: 700px) {
+  .training-app-panel-layout {
+    flex-direction: column;
+    overflow-y: auto;
+  }
+
+  .training-app-panel-side {
+    width: auto;
+    padding: var(--size-4-4);
+    border-right: 0;
+    border-bottom: 1px solid var(--background-modifier-border);
+    overflow: visible;
+  }
+
+  .training-app-panel-exercises {
+    flex-direction: row;
+    overflow-x: auto;
+  }
+
+  .training-app-panel button.training-app-panel-exercise {
+    flex-shrink: 0;
+    max-width: 220px;
+  }
+
+  .training-app-panel-actions {
+    flex-direction: row;
+  }
+
+  .training-app-panel-actions button {
+    flex: 1;
+  }
+
+  .training-app-panel-main {
+    overflow: visible;
+  }
+
+  .training-app-panel-header,
+  .training-app-panel-body {
+    padding-left: var(--size-4-4);
+    padding-right: var(--size-4-4);
+  }
+
+  .training-app-panel-body {
+    overflow: visible;
+  }
+
+}

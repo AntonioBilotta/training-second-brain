@@ -16,3 +16,6 @@ ehthumbs.db
 *.tmp
 *.swp
 .trash/
+
+# Training App: impostazioni del plugin, contengono il token
+.obsidian/plugins/training-app/data.json
