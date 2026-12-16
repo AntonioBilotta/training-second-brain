@@ -1,9 +1,9 @@
 ---
 type: source
 creation_date: 2026-11-08
-update_date: 2026-11-08
+update_date: 2026-12-16
 source_date: 2026-09-29
-related_sources: [journal_2026_08_workout, journal_2026_09_13_infortunio_deltoide_posteriore_dx]
+related_sources: [journal_2026_08_workout, journal_2026_09_13_infortunio_deltoide_posteriore_dx, journal_2026_12_16_stance_stacco]
 tags: [journal, workout, liftoff, autoregolazione, squat, panca_piana, stacco_da_terra, mav, rpe, 2026]
 ---
 
@@ -72,6 +72,9 @@ Dal 2026-09-20 compare un **quarto template**, "Squat + Bench + Deadlift" (sedut
 | 09-20 | 100 × 4 × 4 | "Variante fermo a 1 cm da terra" |
 | 09-24 | 114 × 7, 114 × 4 × 3, 123 × 5 | |
 | 09-27 | 100 × 4 × 4 | "Variante fermo a 1 cm da terra" |
+
+> [!note] Stance
+> Stacco principale del periodo in **sumo**; la nota "Regular" del 09-16 indica che quel giorno il regular è stato usato come variante al posto del sumo ([[journal_2026_12_16_stance_stacco]]).
 
 ## Complementari
 

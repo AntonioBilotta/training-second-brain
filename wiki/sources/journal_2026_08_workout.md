@@ -1,9 +1,9 @@
 ---
 type: source
 creation_date: 2026-11-08
-update_date: 2026-11-08
+update_date: 2026-12-16
 source_date: 2026-08-27
-related_sources: [journal_2026_08_05_massimali]
+related_sources: [journal_2026_08_05_massimali, journal_2026_12_16_stance_stacco]
 tags: [journal, workout, liftoff, autoregolazione, squat, panca_piana, stacco_da_terra, mav, 2026]
 ---
 
@@ -74,7 +74,7 @@ Dip zavorrate (15 kg), stacco rumeno (80 kg), trazioni zavorrate (20 kg, poi 15 
 ## Osservazioni
 
 - Panca presente in **tutte** le 10 sedute; squat in 6; stacco in 4 — coerente con la gerarchia di densità panca > squat > stacco descritta in [[programma_11_vs_programma_15_pattern_per_alzata]].
-- Nello stacco compare lo **stance sumo** (08-19, 08-26), assente nei programmi [[francesco_valente|Valente]] documentati (regular).
+- Nello stacco compare lo **stance sumo** (08-19, 08-26), assente nei programmi [[francesco_valente|Valente]] documentati (regular). Da agosto il sumo è lo stacco principale ([[journal_2026_12_16_stance_stacco]]).
 
 ## Concepts
 

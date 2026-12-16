@@ -79,7 +79,7 @@ blocks:
         title: Stacco volume · Tempo bench
         exercises:
           - exercise: deadlift
-            label: Stacco — volume
+            label: Stacco sumo — volume
             warmup: floor
             sets:
               - {count: 3, reps: {per_week: [5, 6, 7]}, load: {pct: {per_microcycle: [68, 71, 74, 77]}}}
@@ -164,21 +164,21 @@ blocks:
             sets:
               - {count: 3, reps: {per_week: [5, 6, 7]}, load: {pct: {per_microcycle: [66, 69, 72, 75]}}}
           - exercise: deadlift
-            label: Stacco — intensità
+            label: Stacco sumo — intensità
             warmup: floor
             note: "Freno: se le doppie superano RPE 7, −5 % in questa seduta."
             sets: *intensity
           - exercise: deadlift
             variant: paused
             weeks: 1-6
-            label: Stacco fermo — fermo a 1 cm da terra
+            label: Stacco sumo fermo — fermo a 1 cm da terra
             execution: fermo a 1 cm da terra per 1", poi completa l'alzata
             sets:
               - {count: 2, reps: 2, load: {pct: {per_microcycle: [71, 74, 77, 80]}}}
           - exercise: deadlift
             variant: paused
             weeks: 7-11
-            label: Stacco fermo — fermo al ginocchio
+            label: Stacco sumo fermo — fermo al ginocchio
             execution: fermo al ginocchio per 1", poi completa l'alzata
             sets:
               - {count: 2, reps: 2, load: {pct: {per_microcycle: [71, 74, 77, 80]}}}
@@ -222,7 +222,7 @@ blocks:
             warmup: barbell
             sets: *taper_moderate
           - exercise: deadlift
-            label: Stacco
+            label: Stacco sumo
             warmup: floor
             sets: *taper_moderate
       L:
@@ -255,6 +255,6 @@ blocks:
             warmup: barbell
             sets: *max_test
           - exercise: deadlift
-            label: Stacco
+            label: Stacco sumo
             warmup: floor
             sets: *max_test

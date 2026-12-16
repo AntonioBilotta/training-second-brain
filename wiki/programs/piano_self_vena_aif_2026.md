@@ -1,11 +1,11 @@
 ---
 type: program
 creation_date: 2026-11-08
-update_date: 2026-11-29
+update_date: 2026-12-16
 start_date: 2026-11-09
 duration_weeks: 12
 coach: self
-related_sources: [self_vena_aif_2026, meno_intensita_piu_forza_cosa_possiamo_imparare_da_matt_vena, matt_vena_intermediate_powerlifting_program_boostcamp, journal_self_vena_aif_2026_mc1]
+related_sources: [self_vena_aif_2026, meno_intensita_piu_forza_cosa_possiamo_imparare_da_matt_vena, matt_vena_intermediate_powerlifting_program_boostcamp, journal_self_vena_aif_2026_mc1, journal_2026_12_16_stance_stacco]
 tags: [programma, powerlifting, self_programming, matt_vena, submassimale, squat, panca_piana, stacco_da_terra, 2026, 2027]
 ---
 
@@ -25,7 +25,12 @@ Programma scritto dall'utente (self-programming) sul modello del programma inter
 |---|---|---|---|
 | [[squat]] | 170 kg | 175 validato P15; MAV 1 a 150 × 1 il 2026-10-03 ([[journal_2026_10_workout]]) | _in corso_ |
 | [[panca_piana]] | 115 kg | MAV 1 a 120 × 1 il 2026-10-08 ([[journal_2026_10_workout]]) | _in corso_ |
-| [[stacco_da_terra]] (regular) | 180 kg | 190 validato P15; base storica 185 | _in corso_ |
+| [[stacco_da_terra]] (sumo; base da regular) | 180 kg | 190 validato P15 (regular); base storica 185 | _in corso_ |
+
+> [!warning] Base regular, esecuzione sumo
+> Lo stacco del programma è eseguito in **sumo** dal MC1, ma la base di 180 kg deriva dal massimale **regular** del P15: non esiste un massimale sumo testato. Base mantenuta fino a fine programma; il test facoltativo della W12 darà il primo massimale sumo (revisione 2026-12-16 in [[self_vena_aif_2026]]; [[journal_2026_12_16_stance_stacco]]). Etichette dello stacco in `programma.v2.yaml` rinominate con "sumo".
+
+> [!warning] Stale: fino al 2026-12-16 la riga diceva "(regular)", ripreso dal companion.
 
 ## Struttura del microciclo
 
@@ -130,7 +135,7 @@ File di seduta `YYYY-MM-DD W<settimana> <giornata>.md` in una cartella per micro
 
 | Microciclo | Sedute | Aderenza | Note |
 |---|---|---|---|
-| MC1 | 11 su 12 (W3 D saltata) | fondamentali 111/111 ai carichi del piano; complementari 81/90 | singole W3: panca 114 @8, squat 160 @8; stacco 160 @7 (W2); freno mai scattato; nessuna nota sulla spalla — [[journal_self_vena_aif_2026_mc1]] |
+| MC1 | 11 su 12 (W3 D saltata) | fondamentali 111/111 ai carichi del piano; complementari 81/90 | singole W3: panca 114 @8, squat 160 @8; stacco sumo 160 @7 (W2); freno mai scattato; nessuna nota sulla spalla — [[journal_self_vena_aif_2026_mc1]] |
 | MC2 | _da ingerire_ | | |
 | MC3 | _da ingerire_ | | |
 | MC4 + taper | _da ingerire_ | | |

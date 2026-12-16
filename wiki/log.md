@@ -115,3 +115,6 @@ Touched pages: [[journal_self_vena_aif_2026_mc1]], [[piano_self_vena_aif_2026]],
 
 ## [2026-11-29] other | Checkpoint MC1 → MC2 di self_vena_aif_2026: carichi MC2 confermati come da piano; riscaldamento a salti uguali in kg (programma.yaml + genera_sedute.py, revisione nel companion); generate le 12 sedute del MC2 (2026-11-30 → 2026-12-18)
 Touched pages: [[piano_self_vena_aif_2026]]
+
+## [2026-12-16] ingest | Nota stance stacco 2026-12-16 + revisione companion self_vena_aif (Update + Disputed): stacco principale sumo da agosto 2026, regular solo come variante (09-16); base 180 derivata dal regular; corretta la lettura "da settembre annotato Regular"
+Touched pages: [[journal_2026_12_16_stance_stacco]], [[stacco_da_terra]], [[journal_2026_08_workout]], [[journal_2026_09_workout]], [[journal_2026_10_workout]], [[self_vena_aif_2026]], [[piano_self_vena_aif_2026]], [[journal_self_vena_aif_2026_mc1]], [[index]]

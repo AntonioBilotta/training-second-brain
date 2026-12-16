@@ -1,9 +1,9 @@
 ---
 type: source
 creation_date: 2026-11-29
-update_date: 2026-11-29
+update_date: 2026-12-16
 source_date: 2026-11-26
-related_sources: [self_vena_aif_2026, matt_vena_intermediate_powerlifting_program_boostcamp]
+related_sources: [self_vena_aif_2026, matt_vena_intermediate_powerlifting_program_boostcamp, journal_2026_12_16_stance_stacco]
 tags: [journal, workout, self_vena_aif_2026, microciclo, plan_vs_actual, squat, panca_piana, stacco_da_terra, rpe, 2026]
 ---
 
@@ -40,10 +40,11 @@ Pagina aggregata delle sedute del microciclo 1 di [[piano_self_vena_aif_2026]] (
 |---|---|---|---|
 | [[panca_piana]] (giorno C) | 104 | 110 | **114** |
 | [[squat]] (giorno C) | 140 | 150 | **160** |
-| [[stacco_da_terra]] (giorno D) | 150 | **160** | — (saltata) |
+| [[stacco_da_terra]] sumo (giorno D) | 150 | **160** | — (saltata) |
 | Tempo bench (giorno B, sempre @6) | 100 → 2 × 2 a 90 | 100 → 2 × 2 a 90 | 104 → 2 × 2 a 94 |
 
 - W2 C squat: *"sforato il @7 nella singola, la prossima volta mi trattengo"*.
+- Stacco eseguito in **sumo** in tutto il microciclo: i file di seduta non indicano lo stance, chiarito in [[journal_2026_12_16_stance_stacco]].
 - W1 D stacco: *"nella singola mi sono mantenuto perché è la prima settimana dopo la pausa"*.
 
 ## RPE riportati (ultima serie)

@@ -75,13 +75,22 @@ Decisa dall'utente al checkpoint del MC1:
 - Larsen press e Y-T-W invariati.
 - **Riscaldamento a salti uguali in kg**: dal carico di partenza (bilanciere per squat e panca, 60 kg per lo stacco) al primo carico allenante in salti uguali arrotondati a 2,5 kg; 4 serie (5, 3, 2, 1 rip) se il carico è ≥ 100 kg, 3 serie (5, 3, 2) sotto. Prima: 45 / 65 / 80 % del primo carico.
 
+## Revisione 2026-12-16 (stance dello stacco)
+
+Chiarimento dell'utente, nessun carico cambiato:
+
+- Lo stacco del programma è eseguito in **sumo** dal MC1 (stacco principale sumo da agosto 2026; il regular è solo una variante occasionale, annotata come "Regular" nella seduta).
+- La base di **180 kg** deriva dal massimale **regular** (190 validato nel P15) ed è applicata così com'è anche al sumo: non esiste un massimale sumo testato. Base mantenuta fino a fine programma; il test facoltativo della W12 darà il primo massimale sumo.
+- Riferimento: singola sumo a 165 kg @6,5-7 nel MC2.
+- Etichette dello stacco in `programma.v2.yaml` rinominate con "sumo", così lo stance compare nei file di seduta.
+
 ## Massimali di calcolo
 
 | Alzata | Base | Riferimenti |
 |---|---|---|
 | Squat | **170 kg** | 175 validato P15; MAV 1 a 150 × 1 il 2026-10-03; −5 per lo stop *[adattamento]* |
 | Panca | **115 kg** | base conservativa del template; MAV 1 a 120 × 1 il 2026-10-08 |
-| Stacco regular | **180 kg** | 190 validato P15; −5 per lo stop sulla base storica 185 *[adattamento]* |
+| Stacco (base da regular, eseguito sumo) | **180 kg** | 190 validato P15; −5 per lo stop sulla base storica 185 *[adattamento]* |
 
 ## Struttura settimanale (giorni Vena → miei giorni)
 

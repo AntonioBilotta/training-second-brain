@@ -1,9 +1,9 @@
 ---
 type: source
 creation_date: 2026-11-08
-update_date: 2026-11-08
+update_date: 2026-12-16
 source_date: 2026-10-10
-related_sources: [journal_2026_08_workout, journal_2026_09_workout]
+related_sources: [journal_2026_08_workout, journal_2026_09_workout, journal_2026_12_16_stance_stacco]
 tags: [journal, workout, liftoff, autoregolazione, squat, panca_piana, stacco_da_terra, mav, 2026]
 ---
 
@@ -51,6 +51,9 @@ Stessa rotazione a 4 template di [[journal_2026_09_workout]] (Squat + Bench · D
 | 10-02 | 120 × 4 × 4, 130 × 4 | |
 | 10-06 | 125 × 4 × 3, poi 135 × 2, 145 × 2, **155 × 2** | |
 | 10-10 | 110 × 4 × 4 | "Variante fermo a 1 cm da terra" |
+
+> [!note] Stance
+> Stacco in **sumo** (nessuna nota "Regular" nel mese), incluso il 155 × 2 del 10-06 ([[journal_2026_12_16_stance_stacco]]).
 
 ## Complementari
 
