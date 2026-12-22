@@ -124,3 +124,6 @@ Touched pages: [[overview]], [[barbell_squat_routine_vs_tabella_di_prilepin]], [
 
 ## [2026-12-22] ingest | Checkpoint MC2 di self_vena_aif_2026: 12 sedute su 12 in una source page; fondamentali 123/123, complementari 93/96; singole W6 squat 160 @8, stacco 170 @8 (presa e chiusura non pulite), panca 106 @8 (dato da chiarire); freno mai scattato; analisi aperte senza conferme né smentite; proposte per il MC3 in attesa di conferma
 Touched pages: [[journal_self_vena_aif_2026_mc2]], [[piano_self_vena_aif_2026]], [[squat]], [[panca_piana]], [[stacco_da_terra]], [[index]]
+
+## [2026-12-22] other | Chiarimenti di Antonio sul MC2: singola di panca W6 a 106 @8 confermata; face pull W5 C erano Y-T-W; nessun dolore a mano o braccio destro
+Touched pages: [[journal_self_vena_aif_2026_mc2]], [[piano_self_vena_aif_2026]], [[panca_piana]]
