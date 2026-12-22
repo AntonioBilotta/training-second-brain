@@ -127,3 +127,6 @@ Touched pages: [[journal_self_vena_aif_2026_mc2]], [[piano_self_vena_aif_2026]],
 
 ## [2026-12-22] other | Chiarimenti di Antonio sul MC2: singola di panca W6 a 106 @8 confermata; face pull W5 C erano Y-T-W; nessun dolore a mano o braccio destro
 Touched pages: [[journal_self_vena_aif_2026_mc2]], [[piano_self_vena_aif_2026]], [[panca_piana]]
+
+## [2026-12-22] other | Checkpoint MC2 → MC3 di self_vena_aif_2026: carichi MC3 confermati come da piano, nessuna modifica al programma né al companion
+Touched pages: [[piano_self_vena_aif_2026]]

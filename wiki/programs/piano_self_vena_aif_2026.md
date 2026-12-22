@@ -48,6 +48,9 @@ Esposizioni settimanali: panca 4 · squat 2 (+1) · stacco 2, coerenti con la de
 > [!note] Revisione 2026-11-29 (checkpoint MC1)
 > Carichi del MC2 confermati come da piano; riscaldamento cambiato in salti uguali in kg dal carico di partenza (bilanciere, 60 kg per lo stacco) al primo carico allenante ([[self_vena_aif_2026]], [[journal_self_vena_aif_2026_mc1]]). MC2 generato in `raw/journal/2026/da 2026-11-30 a 2026-12-18 self_vena_aif/`.
 
+> [!note] Decisione 2026-12-22 (checkpoint MC2)
+> Carichi del MC3 confermati come da piano, programma invariato. Le due correzioni proposte (fermare la singola di stacco se la mano si apre; face pull ogni giovedì prima della panca) non sono state adottate ([[journal_self_vena_aif_2026_mc2]]).
+
 ## Esecuzione delle varianti
 
 | Esercizio | Esecuzione | Fonte |
