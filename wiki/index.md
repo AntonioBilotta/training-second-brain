@@ -1,6 +1,6 @@
 ---
 type: index
-update_date: 2026-12-16
+update_date: 2026-12-22
 ---
 
 # Wiki Index — Strength training, Powerlifting, Conditioning, Iron Log
@@ -64,7 +64,7 @@ Quick links: [[overview]] · [[log]]
 ## Programs
 
 - [[piano_programma_11_valente_2024]] — Struttura dettagliata del Programma 11 di Francesco Valente (2024-05-13, 9 settimane): progressione squat/panca/stacco, sedute tecniche, ausiliari, compliance (100% W1-W7, 98.4% W8, 94.5% W9). · 2026-08-06
-- [[piano_self_vena_aif_2026]] — Struttura del programma self-programming Vena + AIF (2026-11-09, 12 settimane, in corso): giorno volume + giorno intensità per alzata, microcicli 3 settimane, basi 170/115/180, panca 4 · squat 2+1 · stacco 2 · 2026-12-16
+- [[piano_self_vena_aif_2026]] — Struttura del programma self-programming Vena + AIF (2026-11-09, 12 settimane, in corso): giorno volume + giorno intensità per alzata, microcicli 3 settimane, basi 170/115/180, panca 4 · squat 2+1 · stacco 2 · 2026-12-22
 - [[piano_programma_15_valente_2025]] — Struttura dettagliata del Programma 15 di Francesco Valente (2025-12-15, 9 settimane): progressione squat/panca/stacco a onde, box squat dalla sett. 6, ausiliari con rotazione W5→W6, compliance ~99%, confronto strutturale col Programma 11. · 2026-08-08
 
 ## Sources
@@ -95,6 +95,7 @@ Quick links: [[overview]] · [[log]]
 ### Journal — Workout del programma (aggregati per microciclo)
 
 - [[journal_self_vena_aif_2026_mc1]] — MC1 W1-W3 (2026-11-09 → 11-27): 11 sedute su 12, fondamentali 111/111, singole panca 114 @8 / squat 160 @8 / stacco 160 @7, freno mai scattato · 2026-12-16
+- [[journal_self_vena_aif_2026_mc2]] — MC2 W4-W6 (2026-11-30 → 12-22): 12 sedute su 12, fondamentali 123/123, singole squat 160 @8 / stacco 170 @8 (presa non pulita) / panca 112 @7, freno mai scattato · 2026-12-22
 
 ### Journal — Workout (LiftOff, aggregati per mese)
 

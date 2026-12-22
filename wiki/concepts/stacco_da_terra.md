@@ -1,8 +1,8 @@
 ---
 type: concept
 creation_date: 2026-08-04
-update_date: 2026-12-16
-related_sources: [aif_master_2020_02_costruzione_microciclo, aif_master_2020_10_fase_estensiva, aif_master_2020_11_fase_intensiva, aif_master_2020_12_taper, journal_2026_08_05_massimali, project_invictus_2022_powerlifting_metodo, programma_11_francesco_valente_2024, aif_complemento_1_organizzazione_settimana, journal_2026_08_workout, journal_2026_09_workout, journal_2026_10_workout, self_vena_aif_2026, journal_self_vena_aif_2026_mc1, journal_2026_12_16_stance_stacco]
+update_date: 2026-12-22
+related_sources: [aif_master_2020_02_costruzione_microciclo, aif_master_2020_10_fase_estensiva, aif_master_2020_11_fase_intensiva, aif_master_2020_12_taper, journal_2026_08_05_massimali, project_invictus_2022_powerlifting_metodo, programma_11_francesco_valente_2024, aif_complemento_1_organizzazione_settimana, journal_2026_08_workout, journal_2026_09_workout, journal_2026_10_workout, self_vena_aif_2026, journal_self_vena_aif_2026_mc1, journal_2026_12_16_stance_stacco, journal_self_vena_aif_2026_mc2]
 tags: [stacco, deadlift, fondamentali, powerlifting, forza]
 ---
 
@@ -27,7 +27,7 @@ Alzata fondamentale la cui gestione, secondo il materiale AIF Master 2020, dipen
 - [[programma_15_francesco_valente_2025]] ([[francesco_valente]], 2025-12-15, 9 settimane) — stacco regular su MAR (tecnico: fermo incassata+salita 3" nelle sett. 1-4, poi fermo 2cm + fermo ginocchio dalla sett. 6) + VEN (convenzionale). Percentuali del ciclo calcolate su 185 kg conservativi (il 1RM di ingresso 190 non era stato validato pulito nel test precedente per apertura del grip in chiusura). Delta 1RM personale: **190 → 190 kg** (grip risolto, validazione pulita).
 - Periodo **agosto–ottobre 2026** in autoregolazione libera, senza programma ([[journal_2026_08_workout]] · [[journal_2026_09_workout]] · [[journal_2026_10_workout]]): stacco su 2 template (seduta principale + fermo a 1 cm da terra nella seduta tecnica dal 2026-09-20). Stacco principale **sumo** da agosto (annotato il 2026-08-19 e il 2026-08-26); il 2026-09-16 il regular è usato **come variante** (nota "Regular"), non come cambio di stance ([[journal_2026_12_16_stance_stacco]]). Top set: **155 × 2** (2026-10-06, sumo).
   > [!warning] Stale: fino al 2026-12-16 questa riga diceva "da settembre annotato Regular", leggendo la nota del 2026-09-16 come cambio di stance. Chiarito dall'utente in [[journal_2026_12_16_stance_stacco]].
-- [[self_vena_aif_2026]] (self-programming, 2026-11-09, 12 settimane, **in corso**) — modello del programma intermedio di [[matt_vena]]: giorno di volume + giorno di intensità, microcicli di 3 settimane (+1 rip/settimana, poi +3 %). Dettaglio: [[piano_self_vena_aif_2026]]. Stacco eseguito in **sumo** dal MC1; base 180 kg derivata dal massimale **regular** (190 validato P15): non esiste un massimale sumo testato ([[journal_2026_12_16_stance_stacco]]). Variante con fermo da 1 cm (W1-6) al ginocchio (W7-11). Microciclo 1 ([[journal_self_vena_aif_2026_mc1]]): singole sumo del microciclo 1 a 150 @6 e **160 @7** (W2); singola @8 della W3 non eseguita.
+- [[self_vena_aif_2026]] (self-programming, 2026-11-09, 12 settimane, **in corso**) — modello del programma intermedio di [[matt_vena]]: giorno di volume + giorno di intensità, microcicli di 3 settimane (+1 rip/settimana, poi +3 %). Dettaglio: [[piano_self_vena_aif_2026]]. Stacco eseguito in **sumo** dal MC1; base 180 kg derivata dal massimale **regular** (190 validato P15): non esiste un massimale sumo testato ([[journal_2026_12_16_stance_stacco]]). Variante con fermo da 1 cm (W1-6) al ginocchio (W7-11). Microciclo 1 ([[journal_self_vena_aif_2026_mc1]]): singole sumo del microciclo 1 a 150 @6 e **160 @7** (W2); singola @8 della W3 non eseguita. Microciclo 2 ([[journal_self_vena_aif_2026_mc2]]): 155 @6, 165 @7 e **170 @8** (2026-12-22), quest'ultima con la mano destra che si apre e chiusura non completa; volume a 127,5 × 7 @6-7.
 
 ## Varianti tecniche citate
 
@@ -55,7 +55,7 @@ Da [[journal_2026_12_16_stance_stacco]]:
 
 - **Sumo** = stacco principale da agosto 2026 (sedute libere agosto–ottobre e [[self_vena_aif_2026]]).
 - **Regular** = variante occasionale, annotata come "Regular" nella seduta (es. 2026-09-16). Senza nota = sumo.
-- Il regular è stato l'alzata principale solo nei programmi di [[francesco_valente]] (P11, P15): i massimali 180 e 190 sono regular. Riferimento sumo più recente: singola a 165 kg @6,5-7 (MC2).
+- Il regular è stato l'alzata principale solo nei programmi di [[francesco_valente]] (P11, P15): i massimali 180 e 190 sono regular. Riferimento sumo più recente: singola a 170 kg @8 il 2026-12-22, presa e chiusura non pulite; ultima singola senza note di presa 165 kg @7 il 2026-12-13 ([[journal_self_vena_aif_2026_mc2]]).
 
 ## Criteri di validità in gara
 
@@ -81,4 +81,5 @@ Da [[project_invictus_2022_powerlifting_metodo]]:
 - [[journal_2026_10_workout]]
 - [[self_vena_aif_2026]]
 - [[journal_self_vena_aif_2026_mc1]]
+- [[journal_self_vena_aif_2026_mc2]]
 - [[journal_2026_12_16_stance_stacco]]
