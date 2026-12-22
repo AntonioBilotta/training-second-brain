@@ -115,7 +115,7 @@ Le analisi fatte con un LLM entrano nella wiki se serviranno a una decisione fut
 Oltre al frontmatter comune:
 
 ```yaml
-analysis_kind: infortunio | tecnica | programma | confronto | andamento
+analysis_kind: infortunio | tecnica | programma | confronto | andamento | app
 origin: repo                 # fatta in questa vault; altrimenti il percorso del file in raw/llm/
 status: aperta | confermata | smentita | superata   # solo se contiene ipotesi o proposte
 ```
@@ -127,6 +127,7 @@ Contenuto: domanda, dati esaminati, **osservazioni** separate dalle **interpreta
 - **Infortunio**: una pagina per problema, con gli episodi in ordine di data. Valgono le regole di *Dolore o infortunio*.
 - **Tecnica da video**: una pagina per alzata, `analisi_tecnica_<alzata>.md`. Ogni sezione riporta data, seduta, carico, serie, RPE e angolo di ripresa. Scrivi se hai visto il video o solo fotogrammi; niente angoli o velocità che non siano misurati. Il video non entra nel repo: annota nome del file e dove si trova. In seduta basta una riga in `note::`, per esempio `video IMG_1234, laterale, serie 2`.
 - **Programma**: il piano non cambia. Le modifiche approvate seguono il passo 6 del checkpoint.
+- **Training App**: se a un checkpoint, un ingest o un lint un limite dell'app ti costa un passaggio manuale, un ricalcolo o un dato perso, proponi il miglioramento ad Antonio e, dopo il sì, aggiungilo a [[proposte_training_app]] con problema osservato, proposta, beneficio e stato. Solo problemi incontrati davvero. Il codice si cambia nel repo TrainingApp, con il suo flusso.
 
 ## Lint
 
