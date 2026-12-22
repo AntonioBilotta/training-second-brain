@@ -130,3 +130,6 @@ Touched pages: [[journal_self_vena_aif_2026_mc2]], [[piano_self_vena_aif_2026]],
 
 ## [2026-12-22] other | Checkpoint MC2 → MC3 di self_vena_aif_2026: carichi MC3 confermati come da piano, nessuna modifica al programma né al companion
 Touched pages: [[piano_self_vena_aif_2026]]
+
+## [2026-12-22] other | Nuova regola in CLAUDE.md: proporre miglioramenti per la Training App quando un suo limite pesa sul lavoro della wiki; raccolte le prime 3 proposte
+Touched pages: [[proposte_training_app]], [[index]]
