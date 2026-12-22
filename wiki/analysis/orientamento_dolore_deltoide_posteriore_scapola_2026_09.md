@@ -1,7 +1,10 @@
 ---
 type: analysis
+analysis_kind: infortunio
+origin: repo
+status: aperta
 creation_date: 2026-09-13
-update_date: 2026-09-13
+update_date: 2026-12-22
 related_sources: ["journal_2026_09_13_infortunio_deltoide_posteriore_dx"]
 tags: ["infortunio", "spalla", "deltoide_posteriore", "scapola", "trapezio", "discinesia_scapolare", "panca_piana", "orientamento_non_diagnosi"]
 ---

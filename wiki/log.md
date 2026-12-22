@@ -118,3 +118,6 @@ Touched pages: [[piano_self_vena_aif_2026]]
 
 ## [2026-12-16] ingest | Nota stance stacco 2026-12-16 + revisione companion self_vena_aif (Update + Disputed): stacco principale sumo da agosto 2026, regular solo come variante (09-16); base 180 derivata dal regular; corretta la lettura "da settembre annotato Regular"
 Touched pages: [[journal_2026_12_16_stance_stacco]], [[stacco_da_terra]], [[journal_2026_08_workout]], [[journal_2026_09_workout]], [[journal_2026_10_workout]], [[self_vena_aif_2026]], [[piano_self_vena_aif_2026]], [[journal_self_vena_aif_2026_mc1]], [[index]]
+
+## [2026-12-22] other | Regole della wiki riunite nel solo CLAUDE.md, su decisione dell'utente: eliminati skill (checkpoint-microciclo, diagnosi-infortuni-powerlifting), agent, convenzioni e file Copilot, AGENTS.md, genera_sedute_v1.py; aggiunti .github/scripts/check_links.py e le cartelle vuote di MC3, MC4 e MC5; le analisi fatte con LLM hanno ora tipo, origine e stato e non valgono come fonti; Training App fonte di verità di sedute e massimali
+Touched pages: [[overview]], [[barbell_squat_routine_vs_tabella_di_prilepin]], [[programma_11_di_valente_vs_tabella_di_prilepin]], [[programma_11_vs_programma_15_pattern_per_alzata]], [[template_ciclo_9_settimane_derivato_da_pattern_p11_p15_e_aif]], [[orientamento_dolore_deltoide_posteriore_scapola_2026_09]]

@@ -1,7 +1,9 @@
 ---
 type: analysis
+analysis_kind: confronto
+origin: repo
 creation_date: 2026-08-06
-update_date: 2026-08-06
+update_date: 2026-12-22
 related_sources: ["aif_2019_barbell_squat_routine", "forge_2021_tabella_prilepin", "aif_master_2020_03_parametri_e_mezzi"]
 tags: ["barbell_squat_routine", "tabella_prilepin", "programmazione", "powerlifting", "confronto"]
 ---

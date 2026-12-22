@@ -1,7 +1,7 @@
 ---
 type: overview
 creation_date: 2026-08-04
-update_date: 2026-11-08
+update_date: 2026-12-22
 related_sources: []
 tags: []
 ---
@@ -25,34 +25,26 @@ tags: []
 > [!note] Primo ingest — AIF Master 2020
 > Il primo materiale ingerito è il corso **[[aif]] MASTER PROGRAMMAZIONE — Parma 2020** (ipertrofia e forza), spacchettato in 12 pagine `wiki/sources/aif_master_2020_*` (una per lezione). Impianto concettuale iniziale: [[programmazione]], [[microciclo]], [[parametri_allenamento]], [[intensita_relativa]], [[controllo_motorio]], le tre fasi ([[fase_estensiva]] · [[fase_intensiva]] · [[taper]]), le tre fondamentali ([[squat]] · [[panca_piana]] · [[stacco_da_terra]]) e i pattern [[alternanza_stressante_stimolante_rigenerante]], [[metodo_cresco_facile]], [[milestone]], [[dente_di_sega]].
 
-## How to use this wiki
+## Come si usa
 
-- **INGEST** — drop a journal entry, article, or podcast note under `raw/` then run:
-  ```
-  /wiki-ingest raw/journal/2026-07-14.md
-  ```
-- **QUERY** — ask a question, get a cited answer:
-  ```
-  @wiki-reader "your question"
-  ```
-- **LINT** — periodic health-check:
-  ```
-  /wiki-lint
-  ```
+Le regole sono tutte in `CLAUDE.md`, nella root del repo. Si chiede in linguaggio naturale:
 
-Any evolution of structure (new page types, new folders, new conventions) must be documented in `.github/instructions/wiki-conventions.instructions.md`. The root `copilot-instructions.md` stays a signpost — do not grow it.
+- **Ingest**: "elabora `raw/articles/<file>.md`"
+- **Query**: una domanda; la risposta cita le pagine della wiki
+- **Analisi**: infortuni, tecnica da video, programma, confronti, andamento; si archiviano in `wiki/analysis/` come ipotesi, non come fonti
+- **Lint**: "controlla la wiki"
+- **Checkpoint**: "checkpoint MC<N>" a fine microciclo
 
 ## Flusso allenamento (piano ↔ esecuzione)
 
-I programmi seguono il pattern **plan-vs-actual**:
-
-- **Piano** → `raw/programs/<program>/`: `companion.md` + binario del coach (legacy import) oppure `companion.md` + `programma.yaml` (programma scritto dall'utente, es. [[piano_self_vena_aif_2026]]). Immutabile una volta iniziato.
-- **Esecuzione** → `raw/journal/YYYY/da <inizio> a <fine> <programma>/YYYY-MM-DD W<settimana> <giornata>.md` (una cartella per microciclo): file di seduta creati un microciclo alla volta da `.github/scripts/genera_sedute.py`, con serie da spuntare e campi `rpe::`/`note::`. Dettagli in `.github/instructions/wiki-conventions.instructions.md` § *Generatore delle sedute*.
+- **Piano** → `raw/programs/YYYY/<programma>/`: `companion.md` + file originale del coach, oppure `companion.md` + programma strutturato (es. [[piano_self_vena_aif_2026]]).
+- **Esecuzione** → `raw/journal/YYYY/da <inizio> a <fine> <programma>/`: una cartella per microciclo, un file per seduta. Lo crea il plugin Training App con "Prepara seduta" e lo riscrive "Invia seduta", con le serie registrate nel backend.
+- L'app è la fonte di verità di sedute, serie e massimali; la wiki tiene confronti, interpretazioni e collegamenti.
 - I workout fino al 2026-10-10 vengono dal plugin LiftOff, dismesso il 2026-11-08.
 
 ## iPad + git
 
-Obsidian iOS è collegato al repo remoto con un plugin git. Il Mac genera le sedute e fa push; l'iPad fa pull prima di allenarsi, compila il file della seduta e fa commit + push. Un file di seduta, una volta generato, si modifica solo da iPad.
+Obsidian su iPad si sincronizza con `main` tramite Fit. Le sedute si modificano solo dal plugin o a mano da chi si allena; Claude scrive in `wiki/`.
 
 ## Life areas tracked
 
@@ -83,7 +75,7 @@ _Reflections and syntheses. Each has its own page under `wiki/reflections/`._
 
 ## God pages
 
-_High-centrality hub pages in the wiki graph. Populated by `@wiki-auditor` at the first `/wiki-lint` pass._
+_High-centrality hub pages in the wiki graph. Populated at the first lint pass._
 
 ## Git & team
 

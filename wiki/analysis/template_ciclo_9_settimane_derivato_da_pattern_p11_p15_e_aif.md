@@ -1,7 +1,10 @@
 ---
 type: analysis
+analysis_kind: programma
+origin: repo
+status: aperta
 creation_date: 2026-08-08
-update_date: 2026-08-09
+update_date: 2026-12-22
 related_sources: ["programma_11_francesco_valente_2024", "programma_15_francesco_valente_2025", "aif_complemento_1_organizzazione_settimana", "journal_2026_08_05_massimali"]
 tags: ["template", "programma", "powerlifting", "pattern_atleta", "aif", "alternanza_stimoli", "squat", "panca_piana", "stacco_da_terra", "derivato", "francesco_valente"]
 ---

@@ -1,7 +1,10 @@
 ---
 type: analysis
+analysis_kind: confronto
+origin: repo
+status: aperta
 creation_date: 2026-08-08
-update_date: 2026-08-09
+update_date: 2026-12-22
 related_sources: ["programma_11_francesco_valente_2024", "programma_15_francesco_valente_2025"]
 tags: ["confronto", "programma_11", "programma_15", "francesco_valente", "powerlifting", "pattern_atleta", "frequenza_settimanale", "squat", "panca_piana", "stacco_da_terra"]
 ---

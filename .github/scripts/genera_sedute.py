@@ -2,7 +2,7 @@
 """Genera i file di seduta di un microciclo da un programma training-program/v1.
 
 Specifica dei formati: progetto TrainingApp, docs/formats.md (programma training-program/v1,
-seduta training-session/v1). Il vecchio formato a checklist si genera con genera_sedute_v1.py.
+seduta training-session/v1).
 
 Programma letto: <cartella_programma>/programma.v2.yaml se esiste, altrimenti programma.yaml;
 in entrambi i casi deve dichiarare `format: training-program/v1`.

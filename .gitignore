@@ -19,3 +19,6 @@ ehthumbs.db
 
 # Training App: impostazioni del plugin, contengono il token
 .obsidian/plugins/training-app/data.json
+
+# Python
+__pycache__/
