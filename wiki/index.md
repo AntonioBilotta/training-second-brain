@@ -95,7 +95,7 @@ Quick links: [[overview]] · [[log]]
 ### Journal — Workout del programma (aggregati per microciclo)
 
 - [[journal_self_vena_aif_2026_mc1]] — MC1 W1-W3 (2026-11-09 → 11-27): 11 sedute su 12, fondamentali 111/111, singole panca 114 @8 / squat 160 @8 / stacco 160 @7, freno mai scattato · 2026-12-16
-- [[journal_self_vena_aif_2026_mc2]] — MC2 W4-W6 (2026-11-30 → 12-22): 12 sedute su 12, fondamentali 123/123, singole squat 160 @8 / stacco 170 @8 (presa non pulita) / panca 115 @8, freno mai scattato · 2026-12-28
+- [[journal_self_vena_aif_2026_mc2]] — MC2 W4-W6 (2026-11-30 → 12-22): 12 sedute su 12, fondamentali 123/123, singole squat 160 @8 / stacco 170 @8 (presa non pulita) / panca 106 @8, freno mai scattato · 2026-12-28
 
 ### Journal — Workout (LiftOff, aggregati per mese)
 
