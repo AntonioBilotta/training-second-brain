@@ -136,3 +136,6 @@ Touched pages: [[proposte_training_app]], [[index]]
 
 ## [2026-12-28] other | Riscaldamento a salti fissi in self_vena_aif_2026 (programma.v2.yaml, revisione nel companion) e genera_sedute.py aggiornato per leggerlo; carichi allenanti invariati
 Touched pages: [[piano_self_vena_aif_2026]]
+
+## [2026-12-28] other | Corretta la singola di panca W6 C del MC2: 115 kg @8, non 106, dal video ritrovato da Antonio; il calo rispetto alla W5 non c'è; base 115 e carichi del programma invariati; file di seduta in raw da correggere a cura di Antonio
+Touched pages: [[journal_self_vena_aif_2026_mc2]], [[piano_self_vena_aif_2026]], [[panca_piana]], [[index]]
