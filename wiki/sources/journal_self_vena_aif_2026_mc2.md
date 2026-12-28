@@ -19,7 +19,7 @@ Pagina aggregata delle sedute del microciclo 2 di [[piano_self_vena_aif_2026]] (
 ## Sintesi
 
 - **12 sedute su 12** eseguite; fondamentali completi ai carichi e alle ripetizioni del piano.
-- Singole @8 della W6: squat **160**, stacco sumo **170** con presa e chiusura non pulite, panca **106** (sotto i 112 @7 della W5: vedi *Chiarimenti*).
+- Singole @8 della W6: squat **160**, stacco sumo **170** con presa e chiusura non pulite, panca **106** (sotto i 112 @7 della W5; possibile errore di registrazione, non dimostrato: vedi *Chiarimenti*).
 - Freno di sicurezza **non scattato**: le doppie arrivano al massimo a RPE 7 (squat e stacco, W6).
 - Il face pull risulta eseguito come da programma solo nella W4.
 
@@ -55,7 +55,7 @@ Tra parentesi i giorni di ritardo sulla data prevista. L'ultima seduta è del 20
 | [[stacco_da_terra]] sumo (giorno D) | 155 | 165 | **170** | 150 / 160 / saltata |
 | Tempo bench (giorno B, sempre @6) | 105 → 2 × 2 a 94 | 107,5 → 2 × 2 a 97 | 105 → 2 × 2 a 95 | 100 / 100 / 104 |
 
-A parità di RPE la singola di stacco sale di 5 kg sul MC1 (150 → 155 @6, 160 → 165 @7). Quella di squat è uguale a @7 e @8. Quella di panca sale di 2 kg @6 (104 → 106) e @7 (110 → 112), ma scende di 8 kg @8 (114 → 106).
+A parità di RPE la singola di stacco sale di 5 kg sul MC1 (150 → 155 @6, 160 → 165 @7). Quella di squat è uguale a @7 e @8. Quella di panca sale di 2 kg @6 (104 → 106) e @7 (110 → 112), ma scende di 8 kg @8 (114 → 106, dato incerto: vedi *Chiarimenti*).
 
 ## RPE riportati (minimo-massimo delle serie)
 
@@ -107,7 +107,7 @@ Nessuna nota di dolore nel microciclo. Sull'episodio della presa in W6 D, alla d
 
 ## Chiarimenti
 
-- **Singola di panca W6 C**: 106 kg @8, con le doppie a 90 kg @4,5-5. Nella W5 la singola era 112 @7 con le stesse doppie a @6. Valore confermato da Antonio il 2026-12-22; il motivo del calo non è annotato. Verifica del 2026-12-28: Antonio ha ipotizzato 116, poi 115 da un video, poi si è corretto: *"Ho sbagliato, era un video con 105kg, risale al 19 dicembre"*. Il video, non visto da chi scrive, è compatibile con il 106 della seduta, che resta il dato valido; 115 e 116 sono scartati. Lo stesso 105 è anche la singola di tempo bench della W6 B, già registrata il 2026-12-17.
+- **Singola di panca W6 C**: 106 kg @8, con le doppie a 90 kg @4,5-5. Nella W5 la singola era 112 @7 con le stesse doppie a @6. Valore confermato da Antonio il 2026-12-22, ma messo in dubbio il 2026-12-28: **possibile errore di registrazione, non dimostrato**. Antonio ricorda 116 (*"Credo che l’ultimo @8 sia un errore, era 116"*), senza prove. Il video da 105 kg del 19 dicembre riguarda un'altra serie, la singola @6 di tempo bench della W6 B. Resta valido il 106 della seduta; il calo rispetto alla W5 e al MC1 dipende da questo dato incerto.
 - **Face pull W5 C**: 2 kg × 7 / 7 / 6 @6, contro 20 kg nella W4. Erano Y-T-W, confermato da Antonio il 2026-12-22; la seduta non ha note.
 - **Larsen press**: il companion indica 75 kg per il MC2, `programma.v2.yaml` calcola 72,5 (64 % di 115 = 73,6). Eseguiti 72,5.
 

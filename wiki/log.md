@@ -142,3 +142,6 @@ Touched pages: [[journal_self_vena_aif_2026_mc2]], [[piano_self_vena_aif_2026]],
 
 ## [2026-12-28] other | Annullata la correzione precedente: la singola di panca W6 C torna a 106 @8, come nel file di seduta; il video del 19 dicembre mostra 105 kg, non 115 (Antonio), compatibile con 106; scartati 115 e 116; nessuna modifica a raw né ai carichi del programma
 Touched pages: [[journal_self_vena_aif_2026_mc2]], [[piano_self_vena_aif_2026]], [[panca_piana]], [[index]]
+
+## [2026-12-28] other | Singola di panca W6 C: resta 106 @8, annotata come possibile errore di registrazione non dimostrato (Antonio ricorda 116, nessuna prova); il video da 105 kg del 19 dicembre è la singola @6 di tempo bench della W6 B e non riguarda questo dato, a differenza di quanto scritto nella voce precedente
+Touched pages: [[journal_self_vena_aif_2026_mc2]], [[piano_self_vena_aif_2026]], [[panca_piana]], [[index]]
