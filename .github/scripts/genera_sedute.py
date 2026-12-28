@@ -105,9 +105,13 @@ def serie(cfg, es, settimana, m, k):
         if schema.get("empty_bar_reps"):
             risc.append(dict(tipo="R", kg=float(EMPTY_BAR), rip=str(schema["empty_bar_reps"])))
         base = next((r["kg"] for r in righe if r["calcolato"]), None)
+        if "start_kg" in schema:  # salti fissi: solo le righe sotto il primo carico calcolato
+            rampa = [dict(tipo="R", kg=float(schema["start_kg"] + schema["step_kg"] * i), rip=str(rip))
+                     for i, rip in enumerate(schema["reps"])]
+            risc += rampa[:1] if base is None else [r for r in rampa if r["kg"] < base]
         if base is None:
             risc.append(dict(tipo="R", kg=None, rip="", libero=True))
-        else:
+        elif "steps" in schema:
             for passo_risc in schema["steps"]:
                 w = arrotonda(base * passo_risc["pct"] / 100, passo)
                 if w > EMPTY_BAR:

@@ -133,3 +133,6 @@ Touched pages: [[piano_self_vena_aif_2026]]
 
 ## [2026-12-22] other | Nuova regola in CLAUDE.md: proporre miglioramenti per la Training App quando un suo limite pesa sul lavoro della wiki; raccolte le prime 3 proposte
 Touched pages: [[proposte_training_app]], [[index]]
+
+## [2026-12-28] other | Riscaldamento a salti fissi in self_vena_aif_2026 (programma.v2.yaml, revisione nel companion) e genera_sedute.py aggiornato per leggerlo; carichi allenanti invariati
+Touched pages: [[piano_self_vena_aif_2026]]

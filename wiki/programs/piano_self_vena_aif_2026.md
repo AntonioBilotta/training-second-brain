@@ -1,7 +1,7 @@
 ---
 type: program
 creation_date: 2026-11-08
-update_date: 2026-12-22
+update_date: 2026-12-28
 start_date: 2026-11-09
 duration_weeks: 12
 coach: self
@@ -50,6 +50,9 @@ Esposizioni settimanali: panca 4 · squat 2 (+1) · stacco 2, coerenti con la de
 
 > [!note] Decisione 2026-12-22 (checkpoint MC2)
 > Carichi del MC3 confermati come da piano, programma invariato. Le due correzioni proposte (fermare la singola di stacco se la mano si apre; face pull ogni giovedì prima della panca) non sono state adottate ([[journal_self_vena_aif_2026_mc2]]).
+
+> [!note] Revisione 2026-12-28 (riscaldamento)
+> Riscaldamento a salti fissi al posto di quello a salti uguali del 2026-11-29: squat 70 / 90 / 110, panca 60 / 70 / 80 / 90, stacco 70 / 90 / 110, solo le righe sotto il primo carico allenante. Carichi allenanti invariati ([[self_vena_aif_2026]]).
 
 ## Esecuzione delle varianti
 

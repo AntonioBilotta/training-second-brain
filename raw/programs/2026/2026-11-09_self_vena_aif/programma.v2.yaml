@@ -14,17 +14,9 @@ training_maxes:               # base di calcolo delle %, valori iniziali dell'ut
 rounding: 2.5
 
 warmups:
-  barbell:
-    empty_bar_reps: 10
-    steps:
-      - {pct: 45, reps: 5}
-      - {pct: 65, reps: 3}
-      - {pct: 80, reps: 2}
-  floor:
-    steps:
-      - {pct: 45, reps: 5}
-      - {pct: 65, reps: 3}
-      - {pct: 80, reps: 2}
+  squat: {start_kg: 70, step_kg: 20, reps: [6, 5, 3]}      # salti fissi, dalla revisione 2026-12-28
+  bench: {start_kg: 60, step_kg: 10, reps: [7, 5, 4, 2]}
+  deadlift: {start_kg: 70, step_kg: 20, reps: [5, 5, 3]}
 
 blocks:
   - name: accumulation
@@ -44,7 +36,7 @@ blocks:
         exercises:
           - exercise: squat
             label: Squat — volume
-            warmup: barbell
+            warmup: squat
             sets:
               - {count: 3, reps: {per_week: [5, 6, 7]}, load: {pct: {per_microcycle: [68, 71, 74, 77]}}}
           - exercise: squat
@@ -56,7 +48,7 @@ blocks:
           - exercise: bench
             variant: larsen
             label: Larsen press
-            warmup: barbell
+            warmup: bench
             execution: piedi sollevati da terra, gambe tese, nessuna spinta delle gambe; tocco al petto senza fermo
             sets:
               - {count: 3, reps: {per_week: [6, 7, 8]}, load: {pct: {per_microcycle: [61, 64, 67, 70]}}}
@@ -80,13 +72,13 @@ blocks:
         exercises:
           - exercise: deadlift
             label: Stacco sumo — volume
-            warmup: floor
+            warmup: deadlift
             sets:
               - {count: 3, reps: {per_week: [5, 6, 7]}, load: {pct: {per_microcycle: [68, 71, 74, 77]}}}
           - exercise: bench
             variant: tempo
             label: Tempo bench
-            warmup: barbell
+            warmup: bench
             execution: discesa 3-4", salita normale
             sets:
               - {id: top, count: 1, reps: 1, load: {rpe: 6}}
@@ -114,7 +106,7 @@ blocks:
         exercises:
           - exercise: bench
             label: Panca — intensità
-            warmup: barbell
+            warmup: bench
             note: "Freno: se le doppie superano RPE 7, −5 % in questa seduta."
             sets: &intensity
               - {id: top, count: 1, reps: 1, load: {rpe: {per_week: [6, 7, 8]}}}
@@ -127,7 +119,7 @@ blocks:
               - {count: 3, reps: 2, load: {pct: {per_microcycle: [71, 74, 77, 80]}}}
           - exercise: squat
             label: Squat — intensità
-            warmup: barbell
+            warmup: squat
             note: "Freno: se le doppie superano RPE 7, −5 % in questa seduta."
             sets: *intensity
           - exercise: squat
@@ -154,7 +146,7 @@ blocks:
         exercises:
           - exercise: bench
             label: Panca — volume
-            warmup: barbell
+            warmup: bench
             sets:
               - {count: 3, reps: {per_week: [5, 6, 7]}, load: {pct: {per_microcycle: [68, 71, 74, 77]}}}
           - exercise: bench
@@ -165,7 +157,7 @@ blocks:
               - {count: 3, reps: {per_week: [5, 6, 7]}, load: {pct: {per_microcycle: [66, 69, 72, 75]}}}
           - exercise: deadlift
             label: Stacco sumo — intensità
-            warmup: floor
+            warmup: deadlift
             note: "Freno: se le doppie superano RPE 7, −5 % in questa seduta."
             sets: *intensity
           - exercise: deadlift
@@ -213,29 +205,29 @@ blocks:
         exercises:
           - exercise: squat
             label: Squat
-            warmup: barbell
+            warmup: squat
             sets: &taper_moderate
               - {id: top, count: 1, reps: 1, load: {rpe: 7}}
               - {count: 2, reps: 2, load: {pct: 75}}
           - exercise: bench
             label: Panca
-            warmup: barbell
+            warmup: bench
             sets: *taper_moderate
           - exercise: deadlift
             label: Stacco sumo
-            warmup: floor
+            warmup: deadlift
             sets: *taper_moderate
       L:
         title: Taper — seduta leggera
         exercises:
           - exercise: squat
             label: Squat
-            warmup: barbell
+            warmup: squat
             sets: &taper_light
               - {count: 2, reps: 3, load: {pct: 60}}
           - exercise: bench
             label: Panca
-            warmup: barbell
+            warmup: bench
             sets: *taper_light
       T:
         title: Test dei massimali
@@ -245,16 +237,16 @@ blocks:
         exercises:
           - exercise: squat
             label: Squat
-            warmup: barbell
+            warmup: squat
             sets: &max_test
               - {count: 1, reps: 1, load: {rpe: 6}}
               - {count: 1, reps: 1, load: {rpe: 8}}
               - {count: 1, reps: 1, load: {rpe: 10}}
           - exercise: bench
             label: Panca
-            warmup: barbell
+            warmup: bench
             sets: *max_test
           - exercise: deadlift
             label: Stacco sumo
-            warmup: floor
+            warmup: deadlift
             sets: *max_test
