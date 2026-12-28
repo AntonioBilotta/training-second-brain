@@ -84,6 +84,15 @@ Chiarimento dell'utente, nessun carico cambiato:
 - Riferimento: singola sumo a 165 kg @6,5-7 nel MC2.
 - Etichette dello stacco in `programma.v2.yaml` rinominate con "sumo", così lo stance compare nei file di seduta.
 
+## Revisione 2026-12-28 (riscaldamento a salti fissi)
+
+Decisa dall'utente, nessun carico allenante cambiato. Sostituisce il riscaldamento a salti uguali della revisione 2026-11-29:
+
+- **Riscaldamento con partenza e salto fissi**, solo le righe sotto il primo carico allenante: squat da 70 kg a salti di 20 (6, 5, 3 rip), panca da 60 kg a salti di 10 (7, 5, 4, 2 rip), stacco da 70 kg a salti di 20 (5, 5, 3 rip).
+- Senza un carico calcolato (tempo bench, test della W12): la prima riga, poi a salire.
+- Motivo: è quello che l'utente fa già. Da W4 A a W7 A, 62 delle 71 serie di riscaldamento spuntate hanno questi kg.
+- Schemi `squat`, `bench` e `deadlift` in `programma.v2.yaml` al posto di `barbell` e `floor`.
+
 ## Massimali di calcolo
 
 | Alzata | Base | Riferimenti |
